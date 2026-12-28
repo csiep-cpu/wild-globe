@@ -1,7 +1,7 @@
 // Service worker: makes Wild Globe installable and fast/offline-friendly.
 // App files: network-first (so updates show up), falling back to cache.
 // Drawings, photos, fonts, map library & map tiles: cache-first (they rarely change).
-const VERSION = "wg-v2";
+const VERSION = "wg-v3";
 const SHELL = ["./", "index.html", "animals.js", "images.js", "drawings.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", e => {

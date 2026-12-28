@@ -1,0 +1,16 @@
+{
+  "name": "The Wild Globe",
+  "short_name": "Wild Globe",
+  "description": "A bucket list of the planet's great animal encounters.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16201c",
+  "theme_color": "#16201c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

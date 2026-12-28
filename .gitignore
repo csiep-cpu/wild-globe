@@ -1,0 +1,5 @@
+.env
+*.bak.js
+.DS_Store
+__pycache__/
+_review.html

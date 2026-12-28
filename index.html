@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#16201c">
+<title>the wild globe</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Wild Globe">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<style>
+  :root {
+    --ink: #23302b;
+    --night: #16201c;
+    --cream: #f3ead3;
+    --cream-2: #e6d9b8;
+    --pine: #23423a;
+    --sunset: #d9572b;
+    --sky: #8fb8c9;
+    --gold: #e9b949;
+    --head: "Young Serif", Georgia, serif;
+    --body: "Libre Franklin", system-ui, sans-serif;
+    --panel-w: 440px;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: var(--night); color: var(--cream); font-family: var(--body); overflow: hidden; }
+  #stars, #map { position: fixed; inset: 0; }
+  a { color: inherit; }
+  button, select, input { font-family: inherit; }
+  .caps { font-weight: 800; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+
+  /* ── masthead ── */
+  header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 5; pointer-events: none;
+    padding: calc(env(safe-area-inset-top) + 14px) 16px 26px;
+    background: linear-gradient(var(--night) 40%, rgba(22,32,28,0));
+  }
+  .mast { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  h1 { margin: 0; font: 400 28px/1 var(--head); color: var(--cream); }
+  .sub { margin-top: 6px; opacity: .75; }
+  .tally { pointer-events: auto; cursor: pointer; display: flex; border: 2.5px solid var(--cream); background: var(--night); transition: margin .4s; }
+  .tally div { padding: 5px 9px 4px; text-align: center; line-height: 1.1; }
+  .tally div + div { border-left: 2.5px solid var(--cream); }
+  .tally b { display: block; font: 400 19px var(--head); }
+  .tally .v { background: var(--pine); } .tally .s { background: var(--sunset); }
+  .tally .i { background: var(--cream); color: var(--ink); }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; pointer-events: auto; }
+  .filters button, .filters select {
+    font-weight: 800; font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
+    padding: 5px 8px 4px; border: 2px solid var(--cream); background: var(--night); color: var(--cream); cursor: pointer; border-radius: 0;
+  }
+  .filters button.on { background: var(--cream); color: var(--ink); }
+  .filters button.ev.on { background: var(--sunset); border-color: var(--sunset); color: var(--cream); }
+  .filters button.en.on { background: var(--sky); border-color: var(--sky); color: var(--ink); }
+  .filters button.sv.on { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+  .filters button.sn.on { background: var(--pine); border-color: var(--pine); color: var(--cream); }
+  .filters select { -webkit-appearance: none; appearance: none; padding-right: 22px;
+    background: var(--night) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23f3ead3'/%3E%3C/svg%3E") no-repeat right 7px center; }
+  .filters select option { color: #000; }
+
+  /* ── pins: the animal itself (drawing) — or a colour photo badge until drawn ── */
+  .pin { width: var(--s, 14px); height: var(--s, 14px); cursor: pointer; transition: width .25s, height .25s; }
+  .pin .face {
+    position: absolute; inset: 0; border-radius: 50%; background: var(--cream-2) center / cover;
+    border: 2px solid var(--cream); box-shadow: 2px 2px 0 var(--ink); transition: transform .2s;
+  }
+  body.near .pin { --s: 42px; }
+  body.near .pin .face { border-width: 3px; }
+  .pin.drawn { --s: 26px; }
+  body.near .pin.drawn { --s: 72px; }
+  .pin.drawn img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+    filter: drop-shadow(0 0 1.5px var(--cream)) drop-shadow(0 0 1px var(--cream)) drop-shadow(2px 3px 2px rgba(0,0,0,.55)); transition: transform .2s; }
+  .pin:hover .face, .pin.active .face, .pin:hover img, .pin.active img { transform: scale(1.15); }
+  .pin.active .face { border-color: var(--sunset); }
+  .pin .mark { position: absolute; z-index: 2; right: -6px; top: -6px; width: 18px; height: 18px; border: 2px solid var(--ink);
+    font: 800 10px/14px var(--body); text-align: center; display: none; }
+  body.near .pin.saved .mark, body.near .pin.seen .mark { display: block; }
+  .pin.saved .mark { background: var(--gold); color: var(--ink); }
+  .pin.seen .mark { background: var(--pine); color: var(--cream); }
+  .pin .label { position: absolute; left: calc(100% + 7px); top: 50%; transform: translateY(-50%); white-space: nowrap;
+    font: 400 15px var(--head); color: var(--cream); text-shadow: 0 1px 3px #000, 0 0 12px rgba(0,0,0,.9); opacity: 0; transition: opacity .3s; pointer-events: none; }
+  body.labels .pin .label, .pin:hover .label { opacity: 1; }
+  .pin::after { content: ""; position: absolute; inset: -10px; }
+  .pin.hidden { display: none; }
+
+  /* ── panel ── */
+  .panel {
+    position: fixed; z-index: 10; left: 0; right: 0; bottom: 0; margin: 0 auto; max-width: 580px; max-height: 80vh;
+    overflow-y: auto; overscroll-behavior: contain; background: var(--cream); color: var(--ink);
+    border: 3px solid var(--ink); border-bottom: 0;
+    transform: translateY(105%); transition: transform .4s cubic-bezier(.2,.8,.2,1);
+    padding-bottom: calc(env(safe-area-inset-bottom) + 28px);
+  }
+  .panel.open { transform: none; }
+  @media (min-width: 900px) {
+    .panel { left: auto; right: 18px; top: 18px; bottom: 18px; margin: 0; width: var(--panel-w); max-width: none; max-height: none;
+      border-bottom: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); transform: translateX(calc(100% + 40px)); }
+    body.panel-open .tally { margin-right: calc(var(--panel-w) + 26px); }
+  }
+  .x { position: sticky; top: 0; float: right; z-index: 3; width: 38px; height: 38px; border: 0; border-left: 3px solid var(--ink); border-bottom: 3px solid var(--ink);
+    background: var(--sunset); color: var(--cream); font: 800 20px/1 var(--body); cursor: pointer; }
+  .in { padding: 0 20px; }
+
+  .plate { margin: 0; border-bottom: 3px solid var(--ink); position: relative; }
+  .plate .img { width: 100%; aspect-ratio: 4 / 3; background: var(--cream-2) center / cover no-repeat; }
+  .plate.drawn { background: var(--sky); }
+  .plate.drawn .img { background-size: contain; background-color: transparent; aspect-ratio: 5 / 4; margin: 0 auto; width: 88%; }
+  .credit { position: absolute; right: 6px; bottom: 6px; font-size: 10px; background: rgba(35,48,43,.75); color: var(--cream); padding: 2px 5px; text-decoration: none; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 0; }
+  .tags span { padding: 3px 7px 2px; background: var(--ink); color: var(--cream); }
+  .tags .ev { background: var(--sunset); } .tags .en { background: var(--sky); color: var(--ink); } .tags .lv { background: var(--cream-2); color: var(--ink); }
+  .panel h2 { font: 400 31px/1.04 var(--head); margin: 10px 0 6px; color: var(--pine); }
+  .animal { font-size: 15px; }
+  .animal i { opacity: .7; }
+
+  .advisory { margin: 14px 0 0; border: 2.5px solid var(--sunset); background: #f8dccf; padding: 8px 10px; font-size: 14px; line-height: 1.4; }
+  .advisory b { color: var(--sunset); }
+
+  .facts { margin: 14px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 15px; }
+  .facts dt { padding-top: 3px; }
+  .facts dd { margin: 0; }
+  .cal { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; margin: 12px 0 16px; }
+  .cal span { text-align: center; font-weight: 800; font-size: 11px; padding: 5px 0 4px; background: var(--cream-2); color: #9a8f74; position: relative; }
+  .cal span.on { background: var(--pine); color: var(--cream); }
+  .cal span.now { outline: 2.5px solid var(--sunset); outline-offset: -2.5px; }
+
+  .lede { font-size: 17px; line-height: 1.5; margin: 0 0 10px; font-weight: 500; }
+  .panel p { font-size: 15.5px; line-height: 1.55; margin: 0 0 10px; }
+  .note { background: var(--cream-2); padding: 9px 11px; font-style: italic; }
+
+  .actions { display: flex; gap: 10px; margin: 18px 0 6px; }
+  .act { flex: 1; font-weight: 800; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; padding: 11px 8px 10px;
+    border: 2.5px solid var(--ink); background: var(--cream); color: var(--ink); box-shadow: 3px 3px 0 var(--ink); cursor: pointer; transition: transform .1s, box-shadow .1s; }
+  .act:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); }
+  .act.on.save { background: var(--gold); }
+  .act.on.seen { background: var(--pine); color: var(--cream); }
+
+  .panel h3 { font: 400 19px var(--head); color: var(--sunset); margin: 24px 0 2px; }
+  .small { font-size: 12.5px; opacity: .7; margin: 0 0 4px; }
+  .tier { display: grid; grid-template-columns: 70px 1fr auto; gap: 2px 10px; padding: 10px 0; border-bottom: 2px solid var(--ink); align-items: baseline; }
+  .tier .p { font: 400 19px var(--head); text-align: right; }
+  .tier .w { font-size: 15.5px; font-weight: 500; }
+  .tier .w a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+  .tier .w a:hover { color: var(--sunset); }
+  .tier small { display: block; font-weight: 400; font-size: 13px; opacity: .7; }
+  .tier.none { opacity: .5; }
+  .op { display: block; padding: 10px 0; border-bottom: 2px solid var(--ink); font-size: 15.5px; font-weight: 500; text-decoration: none; }
+  a.op .n { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+  a.op:hover { color: var(--sunset); }
+  .op small { display: block; font-weight: 400; font-size: 13px; opacity: .7; }
+  .fine { font-size: 12px; opacity: .6; margin-top: 22px; line-height: 1.45; }
+
+  /* index */
+  .search { width: 100%; font-size: 16px; padding: 10px 12px; margin: 14px 0 8px; border: 2.5px solid var(--ink); background: #fff8e8; color: var(--ink); outline: none; border-radius: 0; }
+  .search:focus { box-shadow: 3px 3px 0 var(--ink); }
+  .row { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 2px solid var(--ink); cursor: pointer; }
+  .row .th { width: 50px; height: 50px; flex: none; background: var(--cream-2) center / cover; border: 2.5px solid var(--ink); border-radius: 50%; }
+  .row .th.drawn { background-size: contain; border: 0; border-radius: 0; background-color: transparent; }
+  .row .w { flex: 1; min-width: 0; }
+  .row .a { font: 400 17px/1.15 var(--head); color: var(--pine); }
+  .row .b { font-size: 12.5px; opacity: .7; margin-top: 3px; }
+  .row .m span { padding: 3px 6px 2px; }
+  .row .m .s { background: var(--gold); } .row .m .v { background: var(--pine); color: var(--cream); }
+  .row:hover .a { color: var(--sunset); }
+  .count { font-size: 13px; opacity: .7; }
+
+  .hint { position: fixed; bottom: calc(env(safe-area-inset-bottom) + 22px); left: 0; right: 0; text-align: center; pointer-events: none; transition: opacity .8s; z-index: 4; }
+  .hint span { background: var(--cream); color: var(--ink); padding: 6px 10px 5px; border: 2.5px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+  @media (max-width: 600px) {
+    h1 { font-size: 24px; }
+    .sub { display: none; }
+    .filters { flex-wrap: nowrap; overflow-x: auto; margin: 10px -16px 0; padding: 0 16px 4px; scrollbar-width: none; }
+    .filters::-webkit-scrollbar { display: none; }
+    .filters button, .filters select { flex: none; }
+    .tally div { padding: 4px 7px 3px; }
+    .tally b { font-size: 16px; }
+  }
+  .maplibregl-ctrl-attrib { font-size: 10px; }
+</style>
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+<div id="map"></div>
+
+<header>
+  <div class="mast">
+    <div>
+      <h1>the wild globe</h1>
+      <div class="sub caps">a bucket list of the planet's great animal encounters</div>
+    </div>
+    <div class="tally caps" id="tally" title="open the full list"></div>
+  </div>
+  <div class="filters" id="filters"></div>
+</header>
+
+<div class="hint caps" id="hint"><span>spin the globe · pinch to zoom · tap an animal</span></div>
+
+<aside class="panel" id="panel">
+  <button class="x" id="x" aria-label="close">×</button>
+  <div id="content"></div>
+</aside>
+
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="animals.js"></script>
+<script src="images.js"></script>
+<script src="drawings.js"></script>
+<script>
+const LEVEL = { 1: "easy-going", 2: "adventurous", 3: "expedition" };
+const MONTHS = ["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
+const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services";
+const $ = id => document.getElementById(id);
+const DRAW = window.DRAWINGS || {};
+const photo = (a, small) => { const s = (IMAGES[a.id] || {}).src || ""; return small ? s.replace("/500px-", "/120px-") : s; };
+const money = n => n == null ? "—" : "$" + (n >= 10000 ? Math.round(n / 1000) + "k" : n.toLocaleString("en-US"));
+const thisMonth = new Date().getMonth() + 1;
+ANIMALS.forEach((a, i) => a.no = i + 1);
+
+/* ---------- saved & seen (this device, for now) ---------- */
+const KEY = "wildglobe.v2";
+let marks = {};
+try { marks = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+try { const old = JSON.parse(localStorage.getItem("wildglobe.v1") || "{}"); for (const k in old) if (!marks[k]) marks[k] = { saved: !!old[k].want, seen: !!old[k].seen }; } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(marks)); } catch (e) {} };
+const st = id => marks[id] || {};
+
+/* ---------- stars ---------- */
+(() => {
+  const c = $("stars"), d = devicePixelRatio || 1;
+  c.width = innerWidth * d; c.height = innerHeight * d;
+  const g = c.getContext("2d");
+  for (let i = 0; i < 420; i++) {
+    g.fillStyle = `rgba(243,234,211,${Math.random() * .55 + .08})`;
+    g.beginPath(); g.arc(Math.random() * c.width, Math.random() * c.height, Math.random() * 1.1 * d, 0, 7); g.fill();
+  }
+})();
+
+/* ---------- globe ---------- */
+const map = new maplibregl.Map({
+  container: "map", center: [20, 10], zoom: 1.5, minZoom: 0.8, maxZoom: 17,
+  attributionControl: { compact: true },
+  style: {
+    version: 8,
+    projection: { type: "globe" },
+    sky: { "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 5, 1, 7, 0] },
+    sources: {
+      sat: { type: "raster", tileSize: 256, maxzoom: 19, tiles: [`${ESRI}/World_Imagery/MapServer/tile/{z}/{y}/{x}`],
+        attribution: "Imagery © Esri, Maxar, Earthstar Geographics · photos via Wikimedia Commons" },
+      places: { type: "raster", tileSize: 256, maxzoom: 19, tiles: [`${ESRI}/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}`] },
+    },
+    layers: [
+      { id: "sat", type: "raster", source: "sat" },
+      { id: "places", type: "raster", source: "places", minzoom: 3.5, paint: { "raster-opacity": 0.8 } },
+    ],
+  },
+});
+
+const pins = {};
+ANIMALS.forEach(a => {
+  const el = document.createElement("div");
+  const d = DRAW[a.id];
+  el.className = "pin" + (d ? " drawn" : "");
+  el.innerHTML = (d ? `<img src="${d.thumb}" alt="${a.animal}">` : `<div class="face" style="background-image:url('${photo(a, true)}')"></div>`)
+    + `<span class="mark"></span><div class="label">${a.animal}</div>`;
+  el.addEventListener("click", e => { e.stopPropagation(); open(a); });
+  pins[a.id] = el;
+  new maplibregl.Marker({ element: el, anchor: "center", opacityWhenCovered: "0" }).setLngLat([a.lng, a.lat]).addTo(map);
+});
+const syncZoom = () => {
+  const z = map.getZoom();
+  document.body.classList.toggle("near", z >= 2.2);
+  document.body.classList.toggle("labels", z >= 3.4);
+};
+map.on("zoom", syncZoom);
+
+/* ---------- filters ---------- */
+const F = { kind: "all", month: 0 };
+function renderFilters() {
+  const opts = [["all", "all"], ["land", "land"], ["sea", "sea"], ["ice", "ice"], ["sky", "sky"],
+                ["event", "events", "ev"], ["endemic", "endemics", "en"], ["saved", "saved", "sv"], ["seen", "seen", "sn"]];
+  $("filters").innerHTML = opts.map(o => `<button class="${o[2] || ""} ${F.kind === o[0] ? "on" : ""}" data-k="${o[0]}">${o[1]}</button>`).join("")
+    + `<select id="month" aria-label="best month">
+        <option value="0">any month</option>
+        <option value="${thisMonth}">in season now</option>
+        ${MONTHS.map((m, i) => `<option value="${i + 1}">best in ${m}</option>`).join("")}
+      </select>`;
+  $("month").value = String(F.month);
+  $("filters").querySelectorAll("[data-k]").forEach(b => b.onclick = () => { F.kind = b.dataset.k; apply(); renderFilters(); });
+  $("month").onchange = e => { F.month = +e.target.value; apply(); };
+}
+const passes = a => {
+  const s = st(a.id), k = F.kind;
+  const ok = k === "all" || a.kind === k || (k === "event" && a.type === "event") || (k === "endemic" && a.endemic)
+    || (k === "saved" && s.saved) || (k === "seen" && s.seen);
+  return ok && (!F.month || a.months.includes(F.month));
+};
+function apply() {
+  ANIMALS.forEach(a => {
+    const s = st(a.id), el = pins[a.id];
+    el.classList.toggle("hidden", !passes(a));
+    el.classList.toggle("saved", !!s.saved && !s.seen);
+    el.classList.toggle("seen", !!s.seen);
+    el.querySelector(".mark").textContent = s.seen ? "✓" : s.saved ? "★" : "";
+  });
+  const seen = ANIMALS.filter(a => st(a.id).seen).length, saved = ANIMALS.filter(a => st(a.id).saved && !st(a.id).seen).length;
+  $("tally").innerHTML = `<div class="v"><b>${seen}</b>seen</div><div class="s"><b>${saved}</b>saved</div><div class="i"><b>${ANIMALS.length}</b>list</div>`;
+  if (panel.classList.contains("open") && !current) showIndex(true);
+}
+$("tally").onclick = () => showIndex();
+
+/* ---------- panel ---------- */
+const panel = $("panel"), content = $("content");
+let current = null;
+const wide = () => innerWidth >= 900;
+function openPanel() { panel.classList.add("open"); document.body.classList.add("panel-open"); }
+
+function open(a) {
+  stopSpin();
+  if (current) pins[current.id].classList.remove("active");
+  current = a;
+  pins[a.id].classList.add("active");
+  renderCard(a);
+  panel.scrollTop = 0;
+  openPanel();
+  map.flyTo({ center: [a.lng, a.lat], zoom: Math.max(map.getZoom(), 5.5),
+    padding: wide() ? { right: 470 } : { bottom: innerHeight * 0.45 }, speed: 0.9, curve: 1.6, essential: true });
+}
+
+const link = o => o.url ? `<a href="${o.url}" target="_blank" rel="noopener">${o.name}</a>` : o.name;
+
+function renderCard(a) {
+  const s = st(a.id), im = IMAGES[a.id] || {}, d = DRAW[a.id];
+  const tiers = [["budget", "budget"], ["mid", "mid"], ["lux", "luxury"]].map(([k, label]) => {
+    const stay = a.stays[k], price = a.cost[k];
+    if (!stay && price == null) return `<div class="tier none"><span class="caps">${label}</span><span class="w">not really an option here</span><span></span></div>`;
+    return `<div class="tier"><span class="caps">${label}</span>
+      <span class="w">${stay ? link(stay) + (stay.note ? `<small>${stay.note}</small>` : "") : ""}</span>
+      <span class="p">${price != null ? money(price) : ""}</span></div>`;
+  }).join("");
+  content.innerHTML = `
+    <figure class="plate ${d ? "drawn" : ""}">
+      <div class="img" style="background-image:url('${d ? d.big : im.src || ""}')"></div>
+      ${d ? "" : `<a class="credit" href="${im.page || "#"}" target="_blank" rel="noopener">photo: wikipedia</a>`}
+    </figure>
+    <div class="in">
+      <div class="tags caps">
+        ${a.type === "event" ? `<span class="ev">event</span>` : ""}
+        ${a.endemic ? `<span class="en">only in ${a.endemic}</span>` : ""}
+        <span>${a.kind}</span><span class="lv">${LEVEL[a.level]}</span>
+      </div>
+      <h2>${a.title}</h2>
+      <div class="animal">${a.animal} · <i>${a.latin}</i></div>
+      ${a.advisory ? `<div class="advisory"><b class="caps">travel advisory</b> — ${a.advisory}</div>` : ""}
+
+      <dl class="facts">
+        <dt class="caps">where</dt><dd>${a.place}, ${a.country}</dd>
+        <dt class="caps">when</dt><dd>${a.season}</dd>
+      </dl>
+      <div class="cal">${MONTHS.map((m, i) => `<span class="${a.months.includes(i + 1) ? "on" : ""} ${i + 1 === thisMonth ? "now" : ""}" title="${m}">${m[0].toUpperCase()}</span>`).join("")}</div>
+
+      <p class="lede">${a.blurb}</p>
+      <p>${a.how}</p>
+      ${a.tip ? `<p class="note">${a.tip}</p>` : ""}
+
+      <div class="actions">
+        <button class="act save ${s.saved ? "on" : ""}" data-k="saved">${s.saved ? "★ saved" : "☆ save"}</button>
+        <button class="act seen ${s.seen ? "on" : ""}" data-k="seen">${s.seen ? "✓ seen it" : "mark as seen"}</button>
+      </div>
+
+      <h3>cost & where to stay</h3>
+      <div class="small">rough per person · ${a.cost.nights} night${a.cost.nights > 1 ? "s" : ""} on the ground · before flights</div>
+      ${tiers}
+
+      <h3>who to go with</h3>
+      ${a.tours.length ? a.tours.map(o => o.url
+        ? `<a class="op" href="${o.url}" target="_blank" rel="noopener"><span class="n">${o.name}</span>${o.note ? `<small>${o.note}</small>` : ""}</a>`
+        : `<div class="op">${o.name}${o.note ? `<small>${o.note}</small>` : ""}</div>`).join("")
+        : `<div class="op"><small>no operator we can vouch for yet — local guides arranged on arrival.</small></div>`}
+
+      <div class="fine">Prices are rough estimates to orient you, not quotes. Seasons, permits and rates change — confirm with operators before booking. Listings are independent, not paid.</div>
+    </div>`;
+  content.querySelectorAll(".act").forEach(b => b.onclick = () => {
+    const m = marks[a.id] = { ...st(a.id) };
+    m[b.dataset.k] = !m[b.dataset.k];
+    save(); apply(); renderCard(a);
+  });
+}
+
+let q = "";
+function showIndex(keep) {
+  stopSpin();
+  if (current) pins[current.id].classList.remove("active");
+  current = null;
+  if (!$("rows")) {
+    content.innerHTML = `
+      <div class="in" style="padding-top:18px">
+        <div class="tags caps"><span>the list</span></div>
+        <h2 id="ihead"></h2>
+        <div class="count" id="icount"></div>
+        <input class="search" id="q" placeholder="search animals, places, countries…" autocomplete="off">
+        <div id="rows"></div>
+      </div>`;
+    $("q").value = q;
+    $("q").oninput = e => { q = e.target.value.toLowerCase().trim(); drawRows(); };
+  }
+  drawRows();
+  if (!keep) panel.scrollTop = 0;
+  openPanel();
+}
+function drawRows() {
+  const list = ANIMALS.filter(a => passes(a) && (!q || [a.title, a.animal, a.place, a.country, a.endemic || ""].join(" ").toLowerCase().includes(q)));
+  $("ihead").textContent = `${list.length} encounter${list.length === 1 ? "" : "s"}`;
+  $("icount").textContent = F.kind !== "all" || F.month ? "filtered — change the filters above" : "the whole bucket list";
+  $("rows").innerHTML = list.map(a => {
+    const s = st(a.id), d = DRAW[a.id];
+    return `<div class="row" data-id="${a.id}">
+      <div class="th ${d ? "drawn" : ""}" style="background-image:url('${d ? d.thumb : photo(a, true)}')"></div>
+      <div class="w"><div class="a">${a.title}</div><div class="b">${a.place} · ${a.country}</div></div>
+      <div class="m caps">${s.seen ? `<span class="v">seen</span>` : s.saved ? `<span class="s">saved</span>` : ""}</div></div>`;
+  }).join("") || `<p class="count">nothing here yet.</p>`;
+  $("rows").querySelectorAll(".row").forEach(r => r.onclick = () => open(ANIMALS.find(a => a.id === r.dataset.id)));
+}
+
+function close() {
+  panel.classList.remove("open"); document.body.classList.remove("panel-open");
+  if (current) pins[current.id].classList.remove("active");
+  current = null;
+}
+$("x").onclick = close;
+map.on("click", close);
+addEventListener("keydown", e => e.key === "Escape" && close());
+let y0 = null;
+panel.addEventListener("touchstart", e => { y0 = panel.scrollTop <= 0 ? e.touches[0].clientY : null; }, { passive: true });
+panel.addEventListener("touchend", e => { if (y0 !== null && e.changedTouches[0].clientY - y0 > 80) close(); y0 = null; });
+
+/* ---------- slow idle spin ---------- */
+let spinning = true;
+function spin() { if (!spinning || map.getZoom() > 3) return; const c = map.getCenter(); map.easeTo({ center: [c.lng - 5, c.lat], duration: 1000, easing: t => t }); }
+function stopSpin() { spinning = false; $("hint").style.opacity = 0; }
+map.on("moveend", spin);
+["mousedown", "touchstart", "wheel"].forEach(ev => map.getCanvas().addEventListener(ev, stopSpin, { passive: true }));
+
+renderFilters(); apply();
+map.on("load", () => { syncZoom(); spin(); });
+if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+</script>
+</body>
+</html>

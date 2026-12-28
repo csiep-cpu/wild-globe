@@ -1,0 +1,99 @@
+# Generates a colourful, transparent-background illustration for each entry with OpenAI's image API.
+#
+#   python3 tools/generate_drawings.py --only gorillas fossa axolotl     # test a few first
+#   python3 tools/generate_drawings.py                                   # everything still missing
+#
+# Reads OPENAI_API_KEY from ./.env (never commit that file). Skips ids that already have a drawing.
+# Writes drawings/<id>.png (600px, for the card) and drawings/thumb/<id>.png (160px, for the globe pin),
+# then rebuilds drawings.js.
+import argparse, base64, json, os, pathlib, re, subprocess, sys, time, urllib.request, urllib.error
+
+root = pathlib.Path(__file__).resolve().parent.parent
+STYLE = ("A single {animal} ({latin}), {pose}. Colourful hand-painted gouache illustration with clean, confident "
+         "shapes and a little visible brush texture; true-to-life natural colours, rich but not neon; friendly "
+         "and characterful without being cartoonish; like a modern wildlife picture-book illustration. "
+         "Full body, centred, filling most of the frame. Isolated on a fully transparent background — "
+         "no ground, no shadow, no scenery, no text, no border.")
+POSE = {"sea": "swimming, side view", "sky": "in a characteristic pose, wings visible"}
+# Extra notes so the animal looks like the WILD one people will actually see.
+HINTS = {
+    "axolotl": "wild-type colouring: dark olive-brown and charcoal with gold speckles and dark feathery gills — NOT the pink pet form",
+    "spirit-bear": "a black bear with a creamy-white coat (the white Kermode 'spirit bear' morph), dark nose and eyes",
+    "kurile-bears": "a large wet brown bear holding a red sockeye salmon in its jaws",
+    "pink-dolphin": "a pink Amazon river dolphin (boto) with long beak and bulbous forehead",
+    "pink-dolphin-hk": "a bubblegum-pink adult Chinese white dolphin with long slender beak",
+    "hectors": "small stocky grey dolphin with black face, black flippers and a distinctive rounded black dorsal fin",
+    "giant-panda": "a wild Qinling giant panda with slightly brownish (rather than black) patches, chewing bamboo",
+    "glowworms": "NOT a worm or insect body. Paint a cave-ceiling scene in miniature: dozens of glowing blue-green pinpoint lights, each with a long dangling glowing silk thread beaded with droplets, like a luminous starry curtain, within a rough rounded shape of dark cave rock",
+    "fireflies": "a single firefly in flight with its abdomen glowing yellow-green",
+    "christmas-crabs": "a bright scarlet-red land crab, front view, claws raised",
+    "jellyfish": "a translucent golden-orange jellyfish with short frilly oral arms",
+    "sardine-run": "a common dolphin bursting through a small silver swirl of sardines",
+    "bubble-net": "a humpback whale lunging up mouth-open with a ring of bubbles around it",
+    "marlin-baitball": "a striped marlin with lit-up blue stripes slashing at a small swirl of sardines",
+    "olm": "a pale pinkish-white blind cave salamander with tiny red external gills",
+    "orangutan": "an adult Bornean orangutan with long shaggy orange-red hair, hanging by one arm",
+    "starlings": "a single common starling in iridescent winter plumage, plus a small swirling murmuration shape behind it",
+    "kasanka-bats": "a straw-coloured fruit bat in flight, wings spread",
+    "christmas": "",
+}
+
+def env_key():
+    if os.environ.get("OPENAI_API_KEY"):
+        return os.environ["OPENAI_API_KEY"]
+    f = root / ".env"
+    if f.exists():
+        for line in f.read_text().splitlines():
+            if line.startswith("OPENAI_API_KEY="):
+                return line.split("=", 1)[1].strip()
+    sys.exit("No OPENAI_API_KEY found in environment or .env")
+
+def entries():
+    src = (root / "animals.js").read_text()
+    return re.findall(r'\{ id: "([^"]+)".*?animal: "([^"]+)", latin: "([^"]+)".*?kind: "([^"]+)"', src, re.S)
+
+def generate(key, model, prompt, quality):
+    body = json.dumps({"model": model, "prompt": prompt, "size": "1024x1024", "quality": quality,
+                       "background": "transparent", "output_format": "png", "n": 1}).encode()
+    req = urllib.request.Request("https://api.openai.com/v1/images/generations", data=body,
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=240) as r:
+        return base64.b64decode(json.load(r)["data"][0]["b64_json"])
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", nargs="*", help="ids to generate")
+    ap.add_argument("--model", default=os.environ.get("IMAGE_MODEL", "gpt-image-2.6-sunburst"))
+    ap.add_argument("--quality", default="medium", choices=["low", "medium", "high"])
+    ap.add_argument("--redo", action="store_true", help="overwrite existing drawings")
+    a = ap.parse_args()
+    key = env_key()
+    out, thumbs = root / "drawings", root / "drawings" / "thumb"
+    thumbs.mkdir(parents=True, exist_ok=True)
+    todo = [e for e in entries() if (not a.only or e[0] in a.only) and (a.redo or not (out / f"{e[0]}.png").exists())]
+    print(f"{len(todo)} to generate with {a.model} ({a.quality})")
+    for i, (id_, animal, latin, kind) in enumerate(todo, 1):
+        prompt = STYLE.format(animal=animal, latin=latin, pose=POSE.get(kind, "standing, three-quarter side view"))
+        if HINTS.get(id_): prompt += " Important: " + HINTS[id_] + "."
+        for attempt in range(3):
+            try:
+                png = generate(key, a.model, prompt, a.quality)
+                break
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode()[:300]
+                print(f"  {id_}: HTTP {e.code} {msg}")
+                if e.code in (400, 401, 403) or "insufficient_quota" in msg: sys.exit(1)
+                time.sleep(10 * (attempt + 1))
+        else:
+            continue
+        big = out / f"{id_}.png"
+        big.write_bytes(png)
+        small = thumbs / f"{id_}.png"
+        small.write_bytes(png)
+        subprocess.run(["sips", "-Z", "600", str(big)], capture_output=True)    # macOS built-in resize, keeps alpha
+        subprocess.run(["sips", "-Z", "160", str(small)], capture_output=True)
+        print(f"[{i}/{len(todo)}] {id_}")
+    subprocess.run([sys.executable, str(root / "tools" / "build_drawings.py")])
+
+if __name__ == "__main__":
+    main()

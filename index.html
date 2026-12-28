@@ -72,11 +72,11 @@
     position: absolute; inset: 0; border-radius: 50%; background: var(--cream-2) center / cover;
     border: 2px solid var(--cream); box-shadow: 2px 2px 0 var(--ink); transition: transform .2s;
   }
-  body.near .pin { --s: 42px; }
+  body.near .pin { --s: 32px; }
   body.near .pin .face { border-width: 3px; }
-  .pin.drawn { --s: 26px; }
-  body.near .pin.drawn { --s: 48px; }
-  body.close .pin.drawn { --s: 78px; }
+  .pin.drawn { --s: 20px; }
+  body.near .pin.drawn { --s: 36px; }
+  body.close .pin.drawn { --s: 58px; }
   .pin.drawn img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
     filter: drop-shadow(0 0 1.5px var(--cream)) drop-shadow(0 0 1px var(--cream)) drop-shadow(2px 3px 2px rgba(0,0,0,.55)); transition: transform .2s; }
   .pin:hover .face, .pin.active .face, .pin:hover img, .pin.active img { transform: scale(1.15); }

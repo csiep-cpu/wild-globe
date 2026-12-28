@@ -35,7 +35,11 @@ HINTS = {
     "orangutan": "an adult Bornean orangutan with long shaggy orange-red hair, hanging by one arm",
     "starlings": "a single common starling in iridescent winter plumage, plus a small swirling murmuration shape behind it",
     "kasanka-bats": "a straw-coloured fruit bat in flight, wings spread",
-    "christmas": "",
+    "douc": "maroon-red lower legs, white forearms, black thighs, golden-orange face with white whiskers, grey body",
+    "mulu-bats": "a small dark free-tailed bat in flight, wings spread, plus a faint spiralling ribbon of tiny bats behind it",
+    "gibbon-experience": "an adult black crested gibbon hanging by one long arm, all black with a small tuft crest",
+    "khao-yai": "a great hornbill in flight with its big yellow casque and black-and-white wings",
+    "beach-kangaroos": "a wallaby standing on sand",
 }
 
 def env_key():

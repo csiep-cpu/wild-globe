@@ -284,6 +284,54 @@ A sperm whale (*Physeter macrocephalus*), hand-drawn naturalist field-guide illu
 ### `timor-whales`
 A pygmy blue whale (*Balaenoptera musculus brevicauda*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
 
+### `gibbon-experience`
+A black crested gibbon (*Nomascus concolor*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `irrawaddy-dolphin`
+A irrawaddy dolphin (*Orcaella brevirostris*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `douc`
+A red-shanked douc langur (*Pygathrix nemaeus*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `dugong`
+A dugong (*Dugong dugon*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `mulu-bats`
+A wrinkle-lipped free-tailed bat (*Mops plicatus*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `sumatran-orangutan`
+A sumatran orangutan (*Pongo abelii*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `donsol`
+A whale shark (*Rhincodon typus*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `proboscis`
+A proboscis monkey (*Nasalis larvatus*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `philippine-tarsier`
+A philippine tarsier (*Carlito syrichta*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `khao-yai`
+A great hornbill (*Buceros bicornis*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `penguin-parade`
+A little penguin (*Eudyptula minor*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `phobjikha-cranes`
+A black-necked crane (*Grus nigricollis*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `kaziranga`
+A indian rhinoceros (*Rhinoceros unicornis*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `golden-monkey`
+A golden monkey (*Cercopithecus kandti*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `beach-kangaroos`
+A agile wallaby (*Notamacropus agilis*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
+### `azores-whales`
+A blue whale (*Balaenoptera musculus*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
+
 ### `kurile-bears`
 A kamchatka brown bear (*Ursus arctos beringianus*), hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette (ochre, olive, rust, slate blue, bone), in the manner of a 19th-century natural-history plate, full body, three-quarter side view, centred, isolated on a fully transparent background, no ground, no shadow, no text, no border.
 

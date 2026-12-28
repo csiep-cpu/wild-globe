@@ -391,5 +391,69 @@ window.IMAGES = {
  "timor-whales": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Pygmy_Blue_whale_skeleton.jpg/500px-Pygmy_Blue_whale_skeleton.jpg",
   "page": "https://en.wikipedia.org/wiki/Pygmy_blue_whale"
+ },
+ "beach-kangaroos": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Agile_Wallaby_pair_-_East_Point_Reserve.jpg/500px-Agile_Wallaby_pair_-_East_Point_Reserve.jpg",
+  "page": "https://en.wikipedia.org/wiki/Agile_wallaby"
+ },
+ "phobjikha-cranes": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Black_necked_crane_at_Hanle.jpg/500px-Black_necked_crane_at_Hanle.jpg",
+  "page": "https://en.wikipedia.org/wiki/Black-necked_crane"
+ },
+ "gibbon-experience": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nomascus_concolor.jpg",
+  "page": "https://en.wikipedia.org/wiki/Black_crested_gibbon"
+ },
+ "azores-whales": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+  "page": "https://en.wikipedia.org/wiki/Blue_whale"
+ },
+ "dugong": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dugong.JPG/500px-Dugong.JPG",
+  "page": "https://en.wikipedia.org/wiki/Dugong"
+ },
+ "golden-monkey": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Golden_monkey_%28Cercopithecus_kandti%29.jpg/500px-Golden_monkey_%28Cercopithecus_kandti%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Golden_monkey"
+ },
+ "khao-yai": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg/500px-Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg",
+  "page": "https://en.wikipedia.org/wiki/Great_hornbill"
+ },
+ "kaziranga": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg/500px-Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg",
+  "page": "https://en.wikipedia.org/wiki/Indian_rhinoceros"
+ },
+ "irrawaddy-dolphin": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Irrawaddy_dolphin-Orcaella_brevirostris_by_2eight.jpg/500px-Irrawaddy_dolphin-Orcaella_brevirostris_by_2eight.jpg",
+  "page": "https://en.wikipedia.org/wiki/Irrawaddy_dolphin"
+ },
+ "penguin-parade": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Eudyptula_minor_Bruny_1.jpg/500px-Eudyptula_minor_Bruny_1.jpg",
+  "page": "https://en.wikipedia.org/wiki/Little_penguin"
+ },
+ "philippine-tarsier": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippine_tarsier_%28Carlito_syrichta_fraterculus%29_Bohol.jpg/500px-Philippine_tarsier_%28Carlito_syrichta_fraterculus%29_Bohol.jpg",
+  "page": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+ },
+ "proboscis": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Proboscis_Monkey_in_Borneo.jpg/500px-Proboscis_Monkey_in_Borneo.jpg",
+  "page": "https://en.wikipedia.org/wiki/Proboscis_monkey"
+ },
+ "douc": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Red-shanked_douc_langur_%28Pygathrix_nemaeus%29_female_and_juvenile_Son_Tra.jpg/500px-Red-shanked_douc_langur_%28Pygathrix_nemaeus%29_female_and_juvenile_Son_Tra.jpg",
+  "page": "https://en.wikipedia.org/wiki/Red-shanked_douc"
+ },
+ "sumatran-orangutan": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Sumatra-Orang-Utan_im_Pongoland.jpg/500px-Sumatra-Orang-Utan_im_Pongoland.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sumatran_orangutan"
+ },
+ "donsol": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg/500px-Similan_Dive_Center_-_great_whale_shark.jpg",
+  "page": "https://en.wikipedia.org/wiki/Whale_shark"
+ },
+ "mulu-bats": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Chaerephon_plicatus_Hardwicke.jpg/500px-Chaerephon_plicatus_Hardwicke.jpg",
+  "page": "https://en.wikipedia.org/wiki/Wrinkle-lipped_free-tailed_bat"
  }
 };

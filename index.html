@@ -252,6 +252,7 @@ const map = new maplibregl.Map({
   style: {
     version: 8,
     projection: { type: "globe" },
+    glyphs: "https://protomaps.github.io/basemaps-assets/fonts/{fontstack}/{range}.pbf",
     sky: { "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 5, 1, 7, 0] },
     sources: {
       sat: { type: "raster", tileSize: 256, maxzoom: 19, tiles: [`${ESRI}/World_Imagery/MapServer/tile/{z}/{y}/{x}`],
@@ -265,24 +266,79 @@ const map = new maplibregl.Map({
   },
 });
 
-const pins = {};
-ANIMALS.forEach(a => {
-  const el = document.createElement("div");
-  const d = DRAW[a.id];
-  el.className = "pin" + (d ? " drawn" : "");
-  el.innerHTML = (d ? `<img src="${d.thumb}" alt="${a.animal}">` : `<div class="face" style="background-image:url('${photo(a, true)}')"></div>`)
-    + `<span class="mark"></span><div class="label">${a.animal}</div>`;
-  el.addEventListener("click", e => { e.stopPropagation(); open(a); });
-  pins[a.id] = el;
-  new maplibregl.Marker({ element: el, anchor: "center", opacityWhenCovered: "0" }).setLngLat([a.lng, a.lat]).addTo(map);
-});
-const syncZoom = () => {
-  const z = map.getZoom();
-  document.body.classList.toggle("near", z >= 2.2);
-  document.body.classList.toggle("labels", z >= 3.4);
-  document.body.classList.toggle("close", z >= 4.5);
-};
-map.on("zoom", syncZoom);
+/* ---------- animals drawn on the map itself (WebGL): smooth on phones, and only visible ones are tappable ---------- */
+const LOADED = new Set();
+const BY_ID = Object.fromEntries(ANIMALS.map(a => [a.id, a]));
+function geo() {
+  return { type: "FeatureCollection", features: ANIMALS.filter(passes).map(a => {
+    const s = st(a.id);
+    return { type: "Feature", geometry: { type: "Point", coordinates: [a.lng, a.lat] },
+      properties: { id: a.id, name: a.animal, img: LOADED.has(a.id) ? "d-" + a.id : "dot",
+        mark: s.seen ? "seen" : s.saved ? "saved" : "", active: current && current.id === a.id ? 1 : 0 } };
+  }) };
+}
+function dotImage() {
+  const c = document.createElement("canvas"); c.width = c.height = 64;
+  const g = c.getContext("2d");
+  g.fillStyle = "#23302b"; g.beginPath(); g.arc(32, 32, 30, 0, 7); g.fill();
+  g.fillStyle = "#f3ead3"; g.beginPath(); g.arc(32, 32, 22, 0, 7); g.fill();
+  return g.getImageData(0, 0, 64, 64);
+}
+let ready = false;
+function refresh() { if (ready) map.getSource("animals").setData(geo()); }
+async function addAnimals() {
+  map.addImage("dot", dotImage());
+  map.addSource("animals", { type: "geojson", data: geo() });
+  map.addLayer({ id: "active-ring", type: "circle", source: "animals", filter: ["==", ["get", "active"], 1],
+    paint: { "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 14, 5, 34], "circle-color": "rgba(217,87,43,.25)",
+             "circle-stroke-color": "#d9572b", "circle-stroke-width": 3, "circle-pitch-alignment": "map" } });
+  map.addLayer({ id: "animals", type: "symbol", source: "animals",
+    layout: { "icon-image": ["get", "img"], "icon-size": ["interpolate", ["linear"], ["zoom"],
+                1, ["case", ["==", ["get", "img"], "dot"], 0.22, 0.13],
+                3, ["case", ["==", ["get", "img"], "dot"], 0.3, 0.22],
+                5, ["case", ["==", ["get", "img"], "dot"], 0.4, 0.32],
+                8, ["case", ["==", ["get", "img"], "dot"], 0.45, 0.4]],
+              "icon-allow-overlap": true, "icon-ignore-placement": true,
+              "symbol-sort-key": ["get", "active"] } });
+  map.addLayer({ id: "marks", type: "circle", source: "animals", filter: ["!=", ["get", "mark"], ""], minzoom: 2,
+    paint: { "circle-radius": 6, "circle-color": ["match", ["get", "mark"], "seen", "#23423a", "#e9b949"],
+             "circle-stroke-color": "#23302b", "circle-stroke-width": 2,
+             "circle-translate": ["interpolate", ["linear"], ["zoom"], 2, ["literal", [12, -12]], 5, ["literal", [18, -18]]] } });
+  map.addLayer({ id: "labels", type: "symbol", source: "animals", minzoom: 3.4,
+    layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Medium"], "text-size": 13,
+              "text-anchor": "left", "text-offset": [2.2, 0], "text-optional": true },
+    paint: { "text-color": "#f3ead3", "text-halo-color": "rgba(22,32,28,.9)", "text-halo-width": 1.6 } });
+  ready = true;
+  // load each painted animal (small thumbnails) and swap it in as it arrives
+  const ids = ANIMALS.filter(a => DRAW[a.id]).map(a => a.id);
+  let i = 0;
+  const worker = async () => {
+    while (i < ids.length) {
+      const id = ids[i++];
+      try {
+        const img = await map.loadImage(DRAW[id].thumb);
+        if (!map.hasImage("d-" + id)) map.addImage("d-" + id, img.data);
+        LOADED.add(id);
+        if (LOADED.size % 12 === 0) refresh();
+      } catch (e) {}
+    }
+  };
+  await Promise.all([worker(), worker(), worker(), worker(), worker(), worker()]);
+  refresh();
+}
+// tap: pick the visible animal nearest the finger (generous touch area)
+function animalAt(pt) {
+  const r = matchMedia("(pointer: coarse)").matches ? 22 : 12;
+  const hits = map.queryRenderedFeatures([[pt.x - r, pt.y - r], [pt.x + r, pt.y + r]], { layers: ["animals"] });
+  let best = null, bd = Infinity;
+  for (const f of hits) {
+    const a = BY_ID[f.properties.id]; if (!a) continue;
+    const q = map.project([a.lng, a.lat]); const d = (q.x - pt.x) ** 2 + (q.y - pt.y) ** 2;
+    if (d < bd) { bd = d; best = a; }
+  }
+  return best;
+}
+map.on("mousemove", e => { if (ready) map.getCanvas().style.cursor = animalAt(e.point) ? "pointer" : ""; });
 
 /* ---------- filters ---------- */
 const F = { kind: "all", month: 0 };
@@ -306,13 +362,7 @@ const passes = a => {
   return ok && (!F.month || a.months.includes(F.month));
 };
 function apply() {
-  ANIMALS.forEach(a => {
-    const s = st(a.id), el = pins[a.id];
-    el.classList.toggle("hidden", !passes(a));
-    el.classList.toggle("saved", !!s.saved && !s.seen);
-    el.classList.toggle("seen", !!s.seen);
-    el.querySelector(".mark").textContent = s.seen ? "✓" : s.saved ? "★" : "";
-  });
+  refresh();
   const seen = ANIMALS.filter(a => st(a.id).seen).length, saved = ANIMALS.filter(a => st(a.id).saved && !st(a.id).seen).length;
   $("tally").innerHTML = `<div class="v"><b>${seen}</b>seen</div><div class="s"><b>${saved}</b>saved</div><div class="i"><b>${ANIMALS.length}</b>list</div>`;
   if (panel.classList.contains("open") && !current) showIndex(true);
@@ -327,9 +377,8 @@ function openPanel() { panel.classList.add("open"); document.body.classList.add(
 
 function open(a) {
   stopSpin();
-  if (current) pins[current.id].classList.remove("active");
   current = a;
-  pins[a.id].classList.add("active");
+  refresh();
   renderCard(a);
   panel.scrollTop = 0;
   openPanel();
@@ -400,8 +449,8 @@ function renderCard(a) {
 let q = "";
 function showIndex(keep) {
   stopSpin();
-  if (current) pins[current.id].classList.remove("active");
   current = null;
+  refresh();
   if (!$("rows")) {
     content.innerHTML = `
       <div class="in" style="padding-top:18px">
@@ -434,11 +483,11 @@ function drawRows() {
 
 function close() {
   panel.classList.remove("open"); document.body.classList.remove("panel-open");
-  if (current) pins[current.id].classList.remove("active");
   current = null;
+  refresh();
 }
 $("x").onclick = close;
-map.on("click", close);
+map.on("click", e => { const a = ready && animalAt(e.point); a ? open(a) : close(); });
 addEventListener("keydown", e => e.key === "Escape" && close());
 let y0 = null;
 panel.addEventListener("touchstart", e => { y0 = panel.scrollTop <= 0 ? e.touches[0].clientY : null; }, { passive: true });
@@ -452,7 +501,7 @@ map.on("moveend", spin);
 ["mousedown", "touchstart", "wheel"].forEach(ev => map.getCanvas().addEventListener(ev, stopSpin, { passive: true }));
 
 renderFilters(); apply();
-map.on("load", () => { syncZoom(); spin(); });
+map.on("load", () => { addAnimals(); spin(); });
 if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 </script>
 </body>

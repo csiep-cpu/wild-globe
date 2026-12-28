@@ -20,8 +20,8 @@ window.ANIMALS = [
   endemic: "Virunga volcanoes & Bwindi", place: "Bwindi Impenetrable Forest", country: "Uganda", lat: -1.05, lng: 29.70, kind: "land", level: 2,
   months: [1, 2, 6, 7, 8, 9, 12], season: "jun – sep and dec – feb (dry seasons)",
   blurb: "Fewer than 1,100 mountain gorillas exist. You hike through steep jungle with trackers until a silverback and his family appear a few metres away.",
-  how: "A permit (≈ $800 in Uganda, $1,500 in Rwanda) buys one hour with a habituated family. Treks take 1–6 hours each way. Book permits 4–6 months out.",
-  tip: "Add a morning at Mabamba Swamp near Entebbe for the prehistoric-looking shoebill.",
+  how: "This trip is in Uganda: a Uganda Wildlife Authority permit (≈ $800) buys one hour with a habituated family in Bwindi. Treks take 1–6 hours each way through steep jungle. Book permits 4–6 months out. Everything listed below is in Bwindi, Uganda.",
+  tip: "The Rwanda alternative: Volcanoes National Park, 2.5 hours from Kigali airport, with shorter, easier treks but a $1,500 permit. Pair it with Rwanda's golden monkeys (see that entry). Uganda is cheaper and wilder; Rwanda is faster and more polished.",
   cost: { nights: 4, budget: 1800, mid: 3500, lux: 9000 },
   stays: {
     budget: { name: "Buhoma Community Rest Camp", note: "community-run bandas at the Buhoma trailhead" },

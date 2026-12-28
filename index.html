@@ -137,6 +137,17 @@
   .lede { font-size: 17px; line-height: 1.5; margin: 0 0 10px; font-weight: 500; }
   .panel p { font-size: 15.5px; line-height: 1.55; margin: 0 0 10px; }
   .note { background: var(--cream-2); padding: 9px 11px; font-style: italic; }
+  .video { margin: 18px 0 6px; }
+  .video .frame { position: relative; aspect-ratio: 16 / 9; border: 2.5px solid var(--ink); box-shadow: 4px 4px 0 var(--ink);
+    background: var(--night) center / cover no-repeat; cursor: pointer; overflow: hidden; }
+  .video .frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video .play { position: absolute; left: 50%; top: 50%; width: 62px; height: 62px; margin: -31px 0 0 -31px; border-radius: 50%;
+    background: var(--sunset); border: 3px solid var(--cream); box-shadow: 3px 3px 0 var(--ink); }
+  .video .play::after { content: ""; position: absolute; left: 23px; top: 17px; border-style: solid; border-width: 11px 0 11px 18px;
+    border-color: transparent transparent transparent var(--cream); }
+  .video .frame:active .play { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+  .video .cap { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; margin-top: 8px; opacity: .8; line-height: 1.35; }
+  .video .cap a { color: inherit; white-space: nowrap; font-weight: 700; }
 
   .actions { display: flex; gap: 10px; margin: 18px 0 6px; }
   .act { flex: 1; font-weight: 800; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; padding: 11px 8px 10px;
@@ -216,6 +227,7 @@
 <script src="animals2.js"></script>
 <script src="images.js"></script>
 <script src="drawings.js"></script>
+<script src="videos.js"></script>
 <script>
 const LEVEL = { 1: "easy-going", 2: "adventurous", 3: "expedition" };
 const MONTHS = ["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
@@ -422,6 +434,7 @@ function renderCard(a) {
       <p class="lede">${a.blurb}</p>
       <p>${a.how}</p>
       ${a.tip ? `<p class="note">${a.tip}</p>` : ""}
+      ${videoBlock(a)}
 
       <div class="actions">
         <button class="act save ${s.saved ? "on" : ""}" data-k="saved">${s.saved ? "★ saved" : "☆ save"}</button>
@@ -440,11 +453,30 @@ function renderCard(a) {
 
       <div class="fine">Prices are rough estimates to orient you, not quotes. Seasons, permits and rates change — confirm with operators before booking. Listings are independent, not paid.</div>
     </div>`;
+  const fr = content.querySelector(".video .frame");
+  if (fr) fr.onclick = () => {
+    if (fr.querySelector("iframe")) return;
+    fr.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${fr.dataset.v}?autoplay=1&playsinline=1&rel=0&modestbranding=1"
+      title="video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  };
   content.querySelectorAll(".act").forEach(b => b.onclick = () => {
     const m = marks[a.id] = { ...st(a.id) };
     m[b.dataset.k] = !m[b.dataset.k];
     save(); apply(); renderCard(a);
   });
+}
+
+// YouTube: show a thumbnail; only load the player when tapped (keeps the card fast)
+function videoBlock(a) {
+  const v = (window.VIDEOS || {})[a.id];
+  const more = "https://www.youtube.com/results?search_query=" + encodeURIComponent(v ? v.q : a.animal + " " + a.place);
+  if (!v) return `<div class="video"><div class="cap"><span></span><a href="${more}" target="_blank" rel="noopener">find videos on youtube ↗</a></div></div>`;
+  const esc = t => t.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  return `<div class="video">
+    <h3>see it first</h3>
+    <div class="frame" data-v="${v.v}" style="background-image:url('https://i.ytimg.com/vi/${v.v}/hqdefault.jpg')" role="button" aria-label="play video"><span class="play"></span></div>
+    <div class="cap"><span>${esc(v.t)} · <i>${esc(v.c)}</i></span><a href="${more}" target="_blank" rel="noopener">more on youtube ↗</a></div>
+  </div>`;
 }
 
 let q = "";

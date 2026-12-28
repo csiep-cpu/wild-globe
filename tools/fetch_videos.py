@@ -6,7 +6,7 @@ import json, re, sys, time, urllib.request, urllib.parse, pathlib
 from concurrent.futures import ThreadPoolExecutor
 
 root = pathlib.Path(__file__).resolve().parent.parent
-src = (root / "animals.js").read_text() + (root / "animals2.js").read_text()
+src = (root / "animals.js").read_text() + (root / "animals2.js").read_text() + (root / "animals3.js").read_text()
 entries = re.findall(r'id: "([^"]+)".*?title: "([^"]+)".*?animal: "([^"]+)".*?place: "([^"]+)"', src, re.S)
 
 out_f = root / "videos.js"
@@ -72,6 +72,8 @@ QUERIES = {
     "gibbon-experience": "Gibbon Experience Laos treehouse zipline",
     "fossa": "fossa Kirindy Madagascar",
     "ras-al-jinz": "Ras al Jinz turtle nesting Oman",
+    "bais-dolphins": "Bais dolphin watching Negros",
+    "subic-bats": "Subic flying foxes bats",
     "angsai-leopard": "snow leopard Angsai Sanjiangyuan Qinghai",
 }
 

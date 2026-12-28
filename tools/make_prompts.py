@@ -1,7 +1,7 @@
 # Writes drawings/PROMPTS.md — one image-generation prompt per entry, all in the same house style.
 import re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
-src = ((root / "animals.js").read_text() + (root / "animals2.js").read_text())
+src = ((root / "animals.js").read_text() + (root / "animals2.js").read_text() + (root / "animals3.js").read_text())
 rows = re.findall(r'\{ id: "([^"]+)".*?animal: "([^"]+)", latin: "([^"]+)"', src, re.S)
 STYLE = ("hand-drawn naturalist field-guide illustration, confident dip-pen ink linework with fine stipple "
          "and cross-hatch shading, loose transparent watercolour washes in a muted earthy palette "

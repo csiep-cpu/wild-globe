@@ -859,5 +859,65 @@ window.IMAGES = {
  "mull-eagles": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/NZ7_5265_%2852812350718%29.jpg/500px-NZ7_5265_%2852812350718%29.jpg",
   "page": "https://en.wikipedia.org/wiki/White-tailed_eagle"
+ },
+ "apo-island": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Apo_Island_east.jpg/500px-Apo_Island_east.jpg",
+  "page": "https://en.wikipedia.org/wiki/Apo_Island"
+ },
+ "tanjung-puting": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Tanjung_Puting30477.jpg/500px-Tanjung_Puting30477.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bornean_orangutan"
+ },
+ "subic-bats": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Acerodon_jubatus_by_Gregg_Yan.jpg/500px-Acerodon_jubatus_by_Gregg_Yan.jpg",
+  "page": "https://en.wikipedia.org/wiki/Giant_golden-crowned_flying_fox"
+ },
+ "hervey-bay": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/500px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+  "page": "https://en.wikipedia.org/wiki/Humpback_whale"
+ },
+ "maleo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Macrocephalon_maleo_-_Muara_Pusian_%282%29.JPG/500px-Macrocephalon_maleo_-_Muara_Pusian_%282%29.JPG",
+  "page": "https://en.wikipedia.org/wiki/Maleo"
+ },
+ "moalboal": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Moalboal_2025-07-05_021.jpg/500px-Moalboal_2025-07-05_021.jpg",
+  "page": "https://en.wikipedia.org/wiki/Moalboal"
+ },
+ "nantu-babirusa": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hirscheber1a.jpg/500px-Hirscheber1a.jpg",
+  "page": "https://en.wikipedia.org/wiki/North_Sulawesi_babirusa"
+ },
+ "anilao": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg/500px-Berghia_coerulescens_%28Laurillard%2C_1830%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Nudibranch"
+ },
+ "palawan-peacock": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Palawan_Peacock_Pheasant_-_male.jpg/500px-Palawan_Peacock_Pheasant_-_male.jpg",
+  "page": "https://en.wikipedia.org/wiki/Palawan_peacock-pheasant"
+ },
+ "philippine-eagle": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Pamarayeg_IIIx2_%28cropped%29.jpg/500px-Pamarayeg_IIIx2_%28cropped%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Philippine_eagle"
+ },
+ "banda-hammerheads": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg/500px-Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Scalloped_hammerhead"
+ },
+ "bais-dolphins": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Osme%C3%B1a_Peak%2C_Cebu%2C_Philippines.jpg/500px-Osme%C3%B1a_Peak%2C_Cebu%2C_Philippines.jpg",
+  "page": "https://en.wikipedia.org/wiki/Ta%C3%B1on_Strait"
+ },
+ "tubbataha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Tubbataha_Shark.jpg/500px-Tubbataha_Shark.jpg",
+  "page": "https://en.wikipedia.org/wiki/Tubbataha_Reef"
+ },
+ "arfak": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Vogelkop_Bowerbird_0A2A9564.jpg/500px-Vogelkop_Bowerbird_0A2A9564.jpg",
+  "page": "https://en.wikipedia.org/wiki/Vogelkop_bowerbird"
+ },
+ "standardwing": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Standardwing_Bird-of-Paradise_0A2A0515_%28cropped%29.jpg/500px-Standardwing_Bird-of-Paradise_0A2A0515_%28cropped%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Standardwing_bird-of-paradise"
  }
 };

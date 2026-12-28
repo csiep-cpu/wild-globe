@@ -18,17 +18,35 @@ window.VIDEOS = {
   "c": "CGTN",
   "q": "snow leopard Angsai"
  },
+ "anilao": {
+  "v": "28YzbSoAKVc",
+  "t": "What Are The Nudibranch and Sea Slugs Anilao Philippines",
+  "c": "Anilao Diving And Photography ",
+  "q": "nudibranch Anilao"
+ },
  "antarctic-peninsula": {
   "v": "BqzJVQ5Ya7Y",
   "t": "How The Leopard Seal Turns the Ice Edge Into a Trap? ",
   "c": "Blue Below",
   "q": "leopard seal Antarctic Peninsula"
  },
+ "apo-island": {
+  "v": "f9bUOnVsGiQ",
+  "t": "Sea Turtles around Apo Island // Philippines 2025 [Vlog 21]",
+  "c": "JAC ONNI",
+  "q": "green sea turtle Apo Island"
+ },
  "arctic-fox": {
   "v": "rrq_Njgpglg",
   "t": "I discover the secret life of an Arctic Fox family in Hornstrandir, Iceland",
   "c": "Dani Connor Wild",
   "q": "arctic fox Hornstrandir"
+ },
+ "arfak": {
+  "v": "nve2hXihgzQ",
+  "t": "Vogelkop Bowerbirds in the Arfak Mountains at their bowers",
+  "c": "Bird Sansar",
+  "q": "vogelkop bowerbird Arfak Mountains (Kwau)"
  },
  "arribada": {
   "v": "fu8ZKP09YNY",
@@ -65,6 +83,18 @@ window.VIDEOS = {
   "t": "Baikal Seal Dens | Asia | BBC America",
   "c": "BBC America",
   "q": "baikal seal Ushkany Islands"
+ },
+ "bais-dolphins": {
+  "v": "XWPz6r4t0Pk",
+  "t": "Dolphin Watching In Bais Bay #baiscity #dolphinwatching",
+  "c": "Kevin & Jam's vlog",
+  "q": "spinner dolphin Bais Bay"
+ },
+ "banda-hammerheads": {
+  "v": "BouTo9oonzE",
+  "t": "Diving the Banda Islands: Hammerhead Sharks, Hidden Reefs & Calico Jack | Indonesia Liveaboard",
+  "c": "Boatique Charters",
+  "q": "scalloped hammerhead Banda Islands & Banda Sea seamounts"
  },
  "barbary-macaque": {
   "v": "mkpxRiTaiO4",
@@ -191,6 +221,12 @@ window.VIDEOS = {
   "t": "Spotting Wild Cassowaries In The Daintree Rainforest.",
   "c": "Letty Elspeth",
   "q": "southern cassowary Daintree Rainforest"
+ },
+ "cenderawasih": {
+  "v": "6kStjitX-Cs",
+  "t": "Whale Shark Encounter – Kwatisore, Cenderawasih Bay (April 2026)",
+  "c": "Off The Beaten Track Travel",
+  "q": "whale shark Kwatisore"
  },
  "chambal": {
   "v": "bV_42jRoms0",
@@ -534,6 +570,12 @@ window.VIDEOS = {
   "c": "SLICE Wild",
   "q": "sperm whale Kaikōura"
  },
+ "kakaban": {
+  "v": "2uY34tdV_V0",
+  "t": "Jellyfish Lake Kakaban @ a abdat",
+  "c": "a abdat",
+  "q": "golden jellyfish Kakaban & Derawan Islands"
+ },
  "kakadu": {
   "v": "KhleTuQw0BI",
   "t": "Tourists risking lives to see crocodiles at Cahills Crossing in Kakadu National Park | ABC News",
@@ -708,6 +750,12 @@ window.VIDEOS = {
   "c": "Josef Beran",
   "q": "parson's chameleon Andasibe-Mantadia"
  },
+ "maleo": {
+  "v": "FwU158EDzco",
+  "t": "Maleo Monitoring through a observation tower? | Maleo Sanctuary Tambun",
+  "c": "Kersty Putri",
+  "q": "maleo Tambun"
+ },
  "malpelo": {
   "v": "6d40IvY0-bQ",
   "t": "Malpelo diving with silky sharks.wmv",
@@ -780,6 +828,12 @@ window.VIDEOS = {
   "c": "Two Tall Travellers",
   "q": "blue whale Mirissa"
  },
+ "moalboal": {
+  "v": "9Bh5OayreK8",
+  "t": "The Ultimate SARDINE RUN & TURTLE Guide 2023 | Moalboal",
+  "c": "Backpacker Felipe",
+  "q": "sardine Panagsama Beach"
+ },
  "mobula": {
   "v": "bDSGs9iAwRU",
   "t": "Munk's Pygmy Devil Ray Swim in La Jolla, a First for the US | Nov 22, 2026",
@@ -821,6 +875,12 @@ window.VIDEOS = {
   "t": "Arctic Musk Ox at Dovre 2026 | Winter Wildlife Photography",
   "c": "Espen Helland",
   "q": "muskox Dovrefjell"
+ },
+ "nantu-babirusa": {
+  "v": "JUKFggBypd0",
+  "t": "Searching for the BABIRUSA in Nantu forest Gorontalo, Sulawesi, Indonesia",
+  "c": "SAM INDOWILD",
+  "q": "north sulawesi babirusa Nantu Forest"
  },
  "narawntapu": {
   "v": "BG0FMVR_5f0",
@@ -912,6 +972,12 @@ window.VIDEOS = {
   "c": "Arctic Explorers",
   "q": "orca Skjervøy"
  },
+ "palawan-peacock": {
+  "v": "M6YyGB8gZAc",
+  "t": "The jewel of Palawan (Palawan Peacock Pheasant)",
+  "c": "Mary Jean Oraa",
+  "q": "palawan peacock-pheasant Sabang"
+ },
  "pallas-cat": {
   "v": "kgrV3_g9rYY",
   "t": "World’s Grumpiest Cat I Frozen Planet II I BBC",
@@ -935,6 +1001,12 @@ window.VIDEOS = {
   "t": "Melbourne - Phillip Island Little Penguins Parade",
   "c": "Viator",
   "q": "little penguin Phillip Island"
+ },
+ "philippine-eagle": {
+  "v": "FsIrZZHujtI",
+  "t": "Philippine Eagle, Pithecophaga jefferyi, Mt  Kitanglad, Mindanao, Philippines, 6 Aug 2023",
+  "c": "Remco Hofland",
+  "q": "philippine eagle Mt Kitanglad"
  },
  "philippine-tarsier": {
   "v": "Q6mxVQw8aCY",
@@ -1164,11 +1236,23 @@ window.VIDEOS = {
   "c": "Travel with the Blairs",
   "q": "sri lankan leopard Yala National Park"
  },
+ "standardwing": {
+  "v": "iEcp-7ZMcZM",
+  "t": "Wallace's Standardwing, Bird of Paradise, Halmahera, Indonesia",
+  "c": "endless explorer",
+  "q": "standardwing bird-of-paradise Halmahera"
+ },
  "starlings": {
   "v": "OhYDkV7JoBM",
   "t": "Sort Sol (Black Sun)",
   "c": "DR",
   "q": "common starling Tønder Marsh"
+ },
+ "subic-bats": {
+  "v": "5FK9tWT5pA4",
+  "t": "Meet the World's Biggest Bat | National Geographic",
+  "c": "National Geographic",
+  "q": "giant golden-crowned flying fox Subic Bay Freeport Zone"
  },
  "sumatran-orangutan": {
   "v": "_eySCkkpzEU",
@@ -1187,6 +1271,12 @@ window.VIDEOS = {
   "t": "Walrus Encounters in Arctic Svalbard",
   "c": "National Geographic-Lindblad Expeditions",
   "q": "walrus Svalbard"
+ },
+ "tanjung-puting": {
+  "v": "icp74ZmMZYw",
+  "t": "Borneo Adventure: Meeting Wild Orangutans in Tanjung Puting",
+  "c": "Dave Dive",
+  "q": "bornean orangutan Tanjung Puting"
  },
  "tari-bop": {
   "v": "nPhVOZiPokA",
@@ -1277,6 +1367,12 @@ window.VIDEOS = {
   "t": "Rare footage shows tuatara and takahē having 'a bit of a scrap' in New Zealand",
   "c": "Guardian Australia",
   "q": "tuatara Zealandia"
+ },
+ "tubbataha": {
+  "v": "U05zxLINnLI",
+  "t": "Untouched Gem. Tubbataha Reef, Philippines. ",
+  "c": "Isaiah McKenzie",
+  "q": "whitetip reef shark Tubbataha Reefs Natural Park"
  },
  "valdes-orca": {
   "v": "f1WPkawVQNU",

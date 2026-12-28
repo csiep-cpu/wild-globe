@@ -3,7 +3,7 @@
 import json, re, urllib.request, urllib.parse, pathlib
 
 root = pathlib.Path(__file__).resolve().parent.parent
-src = ((root / "animals.js").read_text() + (root / "animals2.js").read_text())
+src = ((root / "animals.js").read_text() + (root / "animals2.js").read_text() + (root / "animals3.js").read_text())
 pairs = re.findall(r'id: "([^"]+)".*?wiki: "([^"]+)"', src, re.S)
 
 img = root / "images.js"

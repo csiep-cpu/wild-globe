@@ -54,6 +54,21 @@ HINTS = {
     "gibbon-experience": "an adult black crested gibbon hanging by one long arm, all black with a small tuft crest",
     "khao-yai": "a great hornbill in flight with its big yellow casque and black-and-white wings",
     "beach-kangaroos": "a wallaby standing on sand",
+    "cenderawasih": "a whale shark swimming near-vertical at the surface, mouth open, a few small silver baitfish around its mouth",
+    "arfak": "a plain olive-brown vogelkop bowerbird standing beside its small hut-like bower of sticks with a little pile of bright red berries, blue beetle wings and orange flowers in front",
+    "standardwing": "a male standardwing bird-of-paradise displaying: olive-brown body, glossy emerald-green breast shield fanned out, and two pairs of long thin white feather 'standards' sticking up from each wing",
+    "banda-hammerheads": "a scalloped hammerhead shark, side-on, wide hammer head clearly visible",
+    "nantu-babirusa": "a North Sulawesi babirusa: an almost hairless grey pig whose upper tusks grow up through the top of its snout and curve back toward its forehead",
+    "maleo": "a maleo megapode: glossy black back, pale rosy-pink belly, bare yellow face and a black casque helmet on its head, standing",
+    "kakaban": "a translucent golden-orange Mastigias jellyfish with a round bell and short frilly oral arms",
+    "moalboal": "a dense swirling tornado-shaped school of silver sardines",
+    "tubbataha": "a whitetip reef shark swimming over a small coral head",
+    "apo-island": "a green sea turtle swimming, flippers spread, with a small tuft of seagrass",
+    "philippine-eagle": "a Philippine eagle perched, with its shaggy cream-and-brown spiky crest raised, pale blue-grey deep bill, white underparts",
+    "bais-dolphins": "a spinner dolphin leaping and spinning out of the water",
+    "anilao": "a vivid purple-and-orange nudibranch sea slug with frilly gills, on a tiny piece of reef",
+    "subic-bats": "a giant golden-crowned flying fox in flight: huge dark wings spread, golden-cream crown on its head, fox-like face",
+    "palawan-peacock": "a male Palawan peacock-pheasant: iridescent blue-purple crest and back, white eyebrow stripe, displaying its dark tail spotted with blue-green eye spots",
 }
 
 def env_key():
@@ -67,7 +82,7 @@ def env_key():
     sys.exit("No OPENAI_API_KEY found in environment or .env")
 
 def entries():
-    src = ((root / "animals.js").read_text() + (root / "animals2.js").read_text())
+    src = ((root / "animals.js").read_text() + (root / "animals2.js").read_text() + (root / "animals3.js").read_text())
     return re.findall(r'\{ id: "([^"]+)".*?animal: "([^"]+)", latin: "([^"]+)".*?kind: "([^"]+)"', src, re.S)
 
 def generate(key, model, prompt, quality):

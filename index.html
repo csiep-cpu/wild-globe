@@ -197,6 +197,11 @@
     .tally b { font-size: 16px; }
   }
   .maplibregl-ctrl-attrib { font-size: 10px; }
+  .maplibregl-ctrl-bottom-left { bottom: calc(env(safe-area-inset-bottom) + 60px); left: 6px; }
+  .maplibregl-ctrl-bottom-left .maplibregl-ctrl-group { border: 2.5px solid var(--ink); border-radius: 0; box-shadow: 3px 3px 0 var(--ink); background: var(--cream); }
+  .maplibregl-ctrl-bottom-left .maplibregl-ctrl-group button { width: 40px; height: 40px; }
+  .maplibregl-user-location-dot, .maplibregl-user-location-dot::before { background-color: var(--sunset); }
+  .maplibregl-user-location-accuracy-circle { background-color: rgba(217, 87, 43, .18); }
 </style>
 </head>
 <body>
@@ -225,6 +230,7 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="animals.js"></script>
 <script src="animals2.js"></script>
+<script src="animals3.js"></script>
 <script src="images.js"></script>
 <script src="drawings.js"></script>
 <script src="videos.js"></script>
@@ -535,6 +541,15 @@ map.on("moveend", spin);
 
 renderFilters(); apply();
 map.on("load", () => { addAnimals(); spin(); });
+
+/* ---------- "where am I" — only asks for location when the button is tapped; nothing is stored or sent anywhere ---------- */
+const locate = new maplibregl.GeolocateControl({
+  positionOptions: { enableHighAccuracy: true }, trackUserLocation: true, showAccuracyCircle: true,
+  fitBoundsOptions: { maxZoom: 6 },
+});
+map.addControl(locate, "bottom-left");
+locate.on("trackuserlocationstart", stopSpin);
+locate.on("geolocate", stopSpin);
 if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 </script>
 </body>

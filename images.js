@@ -455,5 +455,409 @@ window.IMAGES = {
  "mulu-bats": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Chaerephon_plicatus_Hardwicke.jpg/500px-Chaerephon_plicatus_Hardwicke.jpg",
   "page": "https://en.wikipedia.org/wiki/Wrinkle-lipped_free-tailed_bat"
+ },
+ "boulders-penguins": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Wikimania_2018%2C_Cape_Town_%28_1050602%29%2C_crop.jpg/500px-Wikimania_2018%2C_Cape_Town_%28_1050602%29%2C_crop.jpg",
+  "page": "https://en.wikipedia.org/wiki/African_penguin"
+ },
+ "amami-rabbit": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Pentalagus_furnessi_387708672.jpg/500px-Pentalagus_furnessi_387708672.jpg",
+  "page": "https://en.wikipedia.org/wiki/Amami_rabbit"
+ },
+ "seal-bay": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Australian_sea_lion_02.JPG/500px-Australian_sea_lion_02.JPG",
+  "page": "https://en.wikipedia.org/wiki/Australian_sea_lion"
+ },
+ "tari-bop": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Blue_Bird_of_Paradise_Paradisaea_rudolphi_%2848837228088%29.jpg/500px-Blue_Bird_of_Paradise_Paradisaea_rudolphi_%2848837228088%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Blue_bird-of-paradise"
+ },
+ "mirissa-blue": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+  "page": "https://en.wikipedia.org/wiki/Blue_whale"
+ },
+ "beqa-sharks": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Bull_shark_%28Carcharhinus_leucas%29.jpg/500px-Bull_shark_%28Carcharhinus_leucas%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bull_shark"
+ },
+ "cape-cross": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cape_Cross_Seal_Colony.jpg/500px-Cape_Cross_Seal_Colony.jpg",
+  "page": "https://en.wikipedia.org/wiki/Cape_Cross"
+ },
+ "chitwan": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Chitwan_swamp.jpg/500px-Chitwan_swamp.jpg",
+  "page": "https://en.wikipedia.org/wiki/Chitwan_National_Park"
+ },
+ "chobe": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Gnus_zebras_chobe_national_park.jpg/500px-Gnus_zebras_chobe_national_park.jpg",
+  "page": "https://en.wikipedia.org/wiki/Chobe_National_Park"
+ },
+ "maria-wombats": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Vombatus_ursinus_-Maria_Island_National_Park.jpg/500px-Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+  "page": "https://en.wikipedia.org/wiki/Common_wombat"
+ },
+ "shark-bay-dugong": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dugong.JPG/500px-Dugong.JPG",
+  "page": "https://en.wikipedia.org/wiki/Dugong"
+ },
+ "narawntapu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Macropus_giganteus_-_Brunkerville.jpg/500px-Macropus_giganteus_-_Brunkerville.jpg",
+  "page": "https://en.wikipedia.org/wiki/Eastern_grey_kangaroo"
+ },
+ "etosha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dust_Cloud_in_Etosha_National_Park.jpg/500px-Dust_Cloud_in_Etosha_National_Park.jpg",
+  "page": "https://en.wikipedia.org/wiki/Etosha_National_Park"
+ },
+ "tawaki": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Fiordland_Crested_Penguin.jpg/500px-Fiordland_Crested_Penguin.jpg",
+  "page": "https://en.wikipedia.org/wiki/Fiordland_penguin"
+ },
+ "chambal": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Gharial_%28Gavialis_gangeticus%29_male.jpg/500px-Gharial_%28Gavialis_gangeticus%29_male.jpg",
+  "page": "https://en.wikipedia.org/wiki/Gharial"
+ },
+ "giant-ibis": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/ThaumantibisGiganteaGronvold.jpg/500px-ThaumantibisGiganteaGronvold.jpg",
+  "page": "https://en.wikipedia.org/wiki/Giant_ibis"
+ },
+ "heron-turtles": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/500px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+  "page": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+ },
+ "lower-zambezi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/500px-Portrait_Hippopotamus_in_the_water.jpg",
+  "page": "https://en.wikipedia.org/wiki/Hippopotamus"
+ },
+ "maui-humpbacks": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/500px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+  "page": "https://en.wikipedia.org/wiki/Humpback_whale"
+ },
+ "hwange": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Hwange_National_Park_-_Down_the_water_hole.jpg/500px-Hwange_National_Park_-_Down_the_water_hole.jpg",
+  "page": "https://en.wikipedia.org/wiki/Hwange_National_Park"
+ },
+ "kea": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Nestor_notabilis_-Fiordland%2C_New_Zealand-8b.jpg/500px-Nestor_notabilis_-Fiordland%2C_New_Zealand-8b.jpg",
+  "page": "https://en.wikipedia.org/wiki/Kea"
+ },
+ "kibale-chimps": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Red_colobus_kibale.JPG/500px-Red_colobus_kibale.JPG",
+  "page": "https://en.wikipedia.org/wiki/Kibale_National_Park"
+ },
+ "lion-tailed-macaque": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Lion-tailed_Macaque_in_Bristol_Zoo.jpg/500px-Lion-tailed_Macaque_in_Bristol_Zoo.jpg",
+  "page": "https://en.wikipedia.org/wiki/Lion-tailed_macaque"
+ },
+ "mon-repos": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/500px-Loggerhead_sea_turtle.jpg",
+  "page": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle"
+ },
+ "ngorongoro": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ngorongoro-1001-2.jpg/500px-Ngorongoro-1001-2.jpg",
+  "page": "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area"
+ },
+ "orange-bellied-parrot": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Neophema_chrysogaster_male_-_Melaleuca.jpg/500px-Neophema_chrysogaster_male_-_Melaleuca.jpg",
+  "page": "https://en.wikipedia.org/wiki/Orange-bellied_parrot"
+ },
+ "lord-howe": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/LordHoweIsland_MtGower_210.JPG/500px-LordHoweIsland_MtGower_210.JPG",
+  "page": "https://en.wikipedia.org/wiki/Providence_petrel"
+ },
+ "ishasha-lions": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Crater_lake_in_Queen_Elizabeth_National_Park.jpg/500px-Crater_lake_in_Queen_Elizabeth_National_Park.jpg",
+  "page": "https://en.wikipedia.org/wiki/Queen_Elizabeth_National_Park"
+ },
+ "ras-al-jinz": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Ras_al_jinz_flickr01.jpg/500px-Ras_al_jinz_flickr01.jpg",
+  "page": "https://en.wikipedia.org/wiki/Ras_al-Jinz"
+ },
+ "bruny-island": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Macropus_rufogriseus_rufogriseus_Bruny.jpg/500px-Macropus_rufogriseus_rufogriseus_Bruny.jpg",
+  "page": "https://en.wikipedia.org/wiki/Red-necked_wallaby"
+ },
+ "lady-elliot": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG/500px-Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+  "page": "https://en.wikipedia.org/wiki/Reef_manta_ray"
+ },
+ "samburu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Two_Giraffes.PNG/500px-Two_Giraffes.PNG",
+  "page": "https://en.wikipedia.org/wiki/Reticulated_giraffe"
+ },
+ "sabi-sand": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/African_Leopard_Sabi_Sands_Fir0002_Oct18.jpg/500px-African_Leopard_Sabi_Sands_Fir0002_Oct18.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sabi_Sand_Game_Reserve"
+ },
+ "kakadu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/SaltwaterCrocodile%28%27Maximo%27%29.jpg/500px-SaltwaterCrocodile%28%27Maximo%27%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Saltwater_crocodile"
+ },
+ "tasman-albatross": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Thalassarche_cauta_-_SE_Tasmania.jpg/500px-Thalassarche_cauta_-_SE_Tasmania.jpg",
+  "page": "https://en.wikipedia.org/wiki/Shy_albatross"
+ },
+ "sloth-bear": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Sloth_Bear_Washington_DC.JPG/500px-Sloth_Bear_Washington_DC.JPG",
+  "page": "https://en.wikipedia.org/wiki/Sloth_bear"
+ },
+ "south-luangwa": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Luangwa_River_crossing.jpg/500px-Luangwa_River_crossing.jpg",
+  "page": "https://en.wikipedia.org/wiki/South_Luangwa_National_Park"
+ },
+ "cassowary": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Southern_Cassowary_7071.jpg/500px-Southern_Cassowary_7071.jpg",
+  "page": "https://en.wikipedia.org/wiki/Southern_cassowary"
+ },
+ "kaikoura": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Mother_and_baby_sperm_whale.jpg/500px-Mother_and_baby_sperm_whale.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sperm_whale"
+ },
+ "minneriya": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Tuskers_of_Sri_Lanka.jpg/500px-Tuskers_of_Sri_Lanka.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sri_Lankan_elephant"
+ },
+ "sundarbans": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Save_the_sundarbans_20.jpg/500px-Save_the_sundarbans_20.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sundarbans"
+ },
+ "tiritiri": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Male_takahe_walking_on_grass.jpg/500px-Male_takahe_walking_on_grass.jpg",
+  "page": "https://en.wikipedia.org/wiki/Takah%C4%93"
+ },
+ "zanzibar-colobus": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Piliocolobus_kirkii_7.jpg/500px-Piliocolobus_kirkii_7.jpg",
+  "page": "https://en.wikipedia.org/wiki/Zanzibar_red_colobus"
+ },
+ "nyungwe-colobus": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Colobus_angolensis.jpg/500px-Colobus_angolensis.jpg",
+  "page": "https://en.wikipedia.org/wiki/Angola_colobus"
+ },
+ "bardia": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Bardiya_02.jpg/500px-Bardiya_02.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bardiya_National_Park"
+ },
+ "gombe": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Gombe_Stream_NP_Mutter_und_Kind.jpg/500px-Gombe_Stream_NP_Mutter_und_Kind.jpg",
+  "page": "https://en.wikipedia.org/wiki/Gombe_National_Park"
+ },
+ "ndutu-calving": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Flamingoes_on_Lake._Ndutu.jpg/500px-Flamingoes_on_Lake._Ndutu.jpg",
+  "page": "https://en.wikipedia.org/wiki/Lake_Ndutu"
+ },
+ "curieuse-tortoises": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Giant_Tortoise.JPG/500px-Giant_Tortoise.JPG",
+  "page": "https://en.wikipedia.org/wiki/Aldabra_giant_tortoise"
+ },
+ "manu": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg/500px-Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg",
+  "page": "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock"
+ },
+ "arctic-fox": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vulpes_lagopus_in_Iceland_%28cropped_3%29.jpg/500px-Vulpes_lagopus_in_Iceland_%28cropped_3%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Arctic_fox"
+ },
+ "machias-puffins": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Puffin_%28Fratercula_arctica%29.jpg/500px-Puffin_%28Fratercula_arctica%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Atlantic_puffin"
+ },
+ "aye-aye": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Wild_aye_aye.jpg/500px-Wild_aye_aye.jpg",
+  "page": "https://en.wikipedia.org/wiki/Aye-aye"
+ },
+ "chilkat-eagles": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/500px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bald_eagle"
+ },
+ "barbary-macaque": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Macaca_sylvanus.Mother_and_baby.jpg/500px-Macaca_sylvanus.Mother_and_baby.jpg",
+  "page": "https://en.wikipedia.org/wiki/Barbary_macaque"
+ },
+ "basking-sharks": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Cetorhinus_maximus_by_greg_skomal.JPG/500px-Cetorhinus_maximus_by_greg_skomal.JPG",
+  "page": "https://en.wikipedia.org/wiki/Basking_shark"
+ },
+ "bazaruto": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/ISS059-E-92404_-_View_of_Mozambique.jpg/500px-ISS059-E-92404_-_View_of_Mozambique.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bazaruto_Archipelago"
+ },
+ "bonito": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Abismo_Anhumas%2C_Bonito%2C_MS.JPG/500px-Abismo_Anhumas%2C_Bonito%2C_MS.JPG",
+  "page": "https://en.wikipedia.org/wiki/Bonito,_Mato_Grosso_do_Sul"
+ },
+ "bosque-geese": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/SnowGooseBoaqueDelApache2.jpg/500px-SnowGooseBoaqueDelApache2.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bosque_del_Apache_National_Wildlife_Refuge"
+ },
+ "bracken-bats": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Bracken_Cave_Bats.jpg/500px-Bracken_Cave_Bats.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bracken_Cave"
+ },
+ "corcovado": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Sirena_Station_at_Corcovado_National_Park_Costa_Rica.jpg/500px-Sirena_Station_at_Corcovado_National_Park_Costa_Rica.jpg",
+  "page": "https://en.wikipedia.org/wiki/Corcovado_National_Park"
+ },
+ "disko-bay": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Disko-bay-icebergs.jpg/500px-Disko-bay-icebergs.jpg",
+  "page": "https://en.wikipedia.org/wiki/Disko_Bay"
+ },
+ "elk-rut": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Jasper.Wapiti-Hirsch.P1033401.jpg/500px-Jasper.Wapiti-Hirsch.P1033401.jpg",
+  "page": "https://en.wikipedia.org/wiki/Elk"
+ },
+ "shetland-otters": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Fischotter%2C_Lutra_Lutra.JPG/500px-Fischotter%2C_Lutra_Lutra.JPG",
+  "page": "https://en.wikipedia.org/wiki/Eurasian_otter"
+ },
+ "everglades": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/500px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+ },
+ "noronha": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg/500px-EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Fernando_de_Noronha"
+ },
+ "falklands": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Gentoo_Penguin.png/500px-Gentoo_Penguin.png",
+  "page": "https://en.wikipedia.org/wiki/Gentoo_penguin"
+ },
+ "rupununi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Myresluger2.jpg/500px-Myresluger2.jpg",
+  "page": "https://en.wikipedia.org/wiki/Giant_anteater"
+ },
+ "tofo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Manta_birostris-Thailand4.jpg/500px-Manta_birostris-Thailand4.jpg",
+  "page": "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray"
+ },
+ "gladden-spit": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Silk_Caye%2C_Stann_Creek%2C_Belize_3.jpg/500px-Silk_Caye%2C_Stann_Creek%2C_Belize_3.jpg",
+  "page": "https://en.wikipedia.org/wiki/Gladden_Spit_and_Silk_Cayes_Marine_Reserve"
+ },
+ "bimini-hammerheads": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Great_hammerhead2.jpg/500px-Great_hammerhead2.jpg",
+  "page": "https://en.wikipedia.org/wiki/Great_hammerhead"
+ },
+ "paracas": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Humboldt_Penguin%2C_Chilo%C3%A9%2C_CL-LL%2C_CL_imported_from_iNaturalist_photo_384752139.jpg/500px-Humboldt_Penguin%2C_Chilo%C3%A9%2C_CL-LL%2C_CL_imported_from_iNaturalist_photo_384752139.jpg",
+  "page": "https://en.wikipedia.org/wiki/Humboldt_penguin"
+ },
+ "ibera": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Flying_Over_Esteros_del_Iber%C3%A1_The_kingdom_of_water%2C_North-eastern_Argentina.jpg/500px-Flying_Over_Esteros_del_Iber%C3%A1_The_kingdom_of_water%2C_North-eastern_Argentina.jpg",
+  "page": "https://en.wikipedia.org/wiki/Iber%C3%A1_Wetlands"
+ },
+ "island-fox": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Urocyon_littoralis_%28Island_fox%29_FWS_001.jpg/500px-Urocyon_littoralis_%28Island_fox%29_FWS_001.jpg",
+  "page": "https://en.wikipedia.org/wiki/Island_fox"
+ },
+ "kaktovik-bears": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Village_of_Kaktovik_in_Alaska.jpg/500px-Village_of_Kaktovik_in_Alaska.jpg",
+  "page": "https://en.wikipedia.org/wiki/Kaktovik,_Alaska"
+ },
+ "lake-clark-bears": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Lake_Clark_National_Park.jpg",
+  "page": "https://en.wikipedia.org/wiki/Lake_Clark_National_Park_and_Preserve"
+ },
+ "lake-malawi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Lake_Malawi_seen_from_orbit.jpg/500px-Lake_Malawi_seen_from_orbit.jpg",
+  "page": "https://en.wikipedia.org/wiki/Lake_Malawi"
+ },
+ "trinidad-leatherbacks": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Leatherback_sea_turtle_Tinglar%2C_USVI_%285839996547%29.jpg/500px-Leatherback_sea_turtle_Tinglar%2C_USVI_%285839996547%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle"
+ },
+ "antarctic-peninsula": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Antarctic_Sound-2016-Brown_Bluff%E2%80%93Leopard_seal_%28Hydrurga_leptonyx%29_04.jpg/500px-Antarctic_Sound-2016-Brown_Bluff%E2%80%93Leopard_seal_%28Hydrurga_leptonyx%29_04.jpg",
+  "page": "https://en.wikipedia.org/wiki/Leopard_seal"
+ },
+ "lake-bogoria": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Flock_of_Lesser_Flamingo_along_with_juvenile_near_Jamnagar_railway_stationDSCN1798_1.jpg/500px-Flock_of_Lesser_Flamingo_along_with_juvenile_near_Jamnagar_railway_stationDSCN1798_1.jpg",
+  "page": "https://en.wikipedia.org/wiki/Lesser_flamingo"
+ },
+ "malpelo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Malpelo_island_NOAA.jpg/500px-Malpelo_island_NOAA.jpg",
+  "page": "https://en.wikipedia.org/wiki/Malpelo_Island"
+ },
+ "elephant-seals": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg/500px-Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg",
+  "page": "https://en.wikipedia.org/wiki/Northern_elephant_seal"
+ },
+ "bonaventure-gannets": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Morus_bassanus_adu.jpg/500px-Morus_bassanus_adu.jpg",
+  "page": "https://en.wikipedia.org/wiki/Northern_gannet"
+ },
+ "nuqui": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Colombia_-_Choc%C3%B3_-_Nuqu%C3%AD.svg/500px-Colombia_-_Choc%C3%B3_-_Nuqu%C3%AD.svg.png",
+  "page": "https://en.wikipedia.org/wiki/Nuqu%C3%AD"
+ },
+ "red-sea-sharks": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Oceanic_Whitetip_Shark_%28cropped%29.jpg/500px-Oceanic_Whitetip_Shark_%28cropped%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Oceanic_whitetip_shark"
+ },
+ "punta-tombo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Chubut-PuntaTombo-P2220157b-small.jpg/500px-Chubut-PuntaTombo-P2220157b-small.jpg",
+  "page": "https://en.wikipedia.org/wiki/Punta_Tombo"
+ },
+ "sea-otters": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg/500px-Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sea_otter"
+ },
+ "silver-bank": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/FMIB_43953_Bahama_Archipelago.jpeg/500px-FMIB_43953_Bahama_Archipelago.jpeg",
+  "page": "https://en.wikipedia.org/wiki/Silver_Bank"
+ },
+ "hermanus": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Southern_right_whale6.jpg/500px-Southern_right_whale6.jpg",
+  "page": "https://en.wikipedia.org/wiki/Southern_right_whale"
+ },
+ "mindo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sword-billed_hummingbird_%28male%29_at_Guango_Lodge%2C_Ecuador_%2821310837273%29.jpg/500px-Sword-billed_hummingbird_%28male%29_at_Guango_Lodge%2C_Ecuador_%2821310837273%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
+ },
+ "tortuguero": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Tortuguero_Nationalpark.jpg/500px-Tortuguero_Nationalpark.jpg",
+  "page": "https://en.wikipedia.org/wiki/Tortuguero_National_Park"
+ },
+ "berenty-sifaka": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Verreauxs_Sifika_Kirindy_Madagascar.jpg/500px-Verreauxs_Sifika_Kirindy_Madagascar.jpg",
+  "page": "https://en.wikipedia.org/wiki/Verreaux%27s_sifaka"
+ },
+ "wapusk-cubs": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Wapusk_2_1996-08-12.jpg/500px-Wapusk_2_1996-08-12.jpg",
+  "page": "https://en.wikipedia.org/wiki/Wapusk_National_Park"
+ },
+ "isla-mujeres": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg/500px-Similan_Dive_Center_-_great_whale_shark.jpg",
+  "page": "https://en.wikipedia.org/wiki/Whale_shark"
+ },
+ "newfoundland": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Gull_Island%2C_Witless_Bay.jpg/500px-Gull_Island%2C_Witless_Bay.jpg",
+  "page": "https://en.wikipedia.org/wiki/Witless_Bay_Ecological_Reserve"
+ },
+ "zakouma": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Girafe_du_parc_national_de_Zakouma.jpg/500px-Girafe_du_parc_national_de_Zakouma.jpg",
+  "page": "https://en.wikipedia.org/wiki/Zakouma_National_Park"
+ },
+ "lammergeier": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/010e_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/500px-010e_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg",
+  "page": "https://en.wikipedia.org/wiki/Bearded_vulture"
+ },
+ "carpathian-bears": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Eurasian_brown_bear_%28Ursus_arctos_arctos%29_female_1.jpg/500px-Eurasian_brown_bear_%28Ursus_arctos_arctos%29_female_1.jpg",
+  "page": "https://en.wikipedia.org/wiki/Eurasian_brown_bear"
+ },
+ "hortobagy-cranes": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Hortobagy-ziehbrunnen.jpg/500px-Hortobagy-ziehbrunnen.jpg",
+  "page": "https://en.wikipedia.org/wiki/Hortob%C3%A1gy_National_Park"
+ },
+ "skomer-puffins": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Skomer_from_Martin%27s_Haven_%287101%29_%28cropped%29.jpg/500px-Skomer_from_Martin%27s_Haven_%287101%29_%28cropped%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/Skomer"
+ },
+ "cantabrian-bears": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/2009Somiedo_%287%29.JPG/500px-2009Somiedo_%287%29.JPG",
+  "page": "https://en.wikipedia.org/wiki/Somiedo_Natural_Park"
+ },
+ "mull-eagles": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/NZ7_5265_%2852812350718%29.jpg/500px-NZ7_5265_%2852812350718%29.jpg",
+  "page": "https://en.wikipedia.org/wiki/White-tailed_eagle"
  }
 };

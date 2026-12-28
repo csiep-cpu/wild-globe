@@ -4,9 +4,21 @@ window.DRAWINGS = {
   "big": "drawings/albatross.png",
   "thumb": "drawings/thumb/albatross.png"
  },
+ "amami-rabbit": {
+  "big": "drawings/amami-rabbit.png",
+  "thumb": "drawings/thumb/amami-rabbit.png"
+ },
  "angsai-leopard": {
   "big": "drawings/angsai-leopard.png",
   "thumb": "drawings/thumb/angsai-leopard.png"
+ },
+ "antarctic-peninsula": {
+  "big": "drawings/antarctic-peninsula.png",
+  "thumb": "drawings/thumb/antarctic-peninsula.png"
+ },
+ "arctic-fox": {
+  "big": "drawings/arctic-fox.png",
+  "thumb": "drawings/thumb/arctic-fox.png"
  },
  "arribada": {
   "big": "drawings/arribada.png",
@@ -20,6 +32,10 @@ window.DRAWINGS = {
   "big": "drawings/axolotl.png",
   "thumb": "drawings/thumb/axolotl.png"
  },
+ "aye-aye": {
+  "big": "drawings/aye-aye.png",
+  "thumb": "drawings/thumb/aye-aye.png"
+ },
  "azores-whales": {
   "big": "drawings/azores-whales.png",
   "thumb": "drawings/thumb/azores-whales.png"
@@ -27,6 +43,22 @@ window.DRAWINGS = {
  "baikal-nerpa": {
   "big": "drawings/baikal-nerpa.png",
   "thumb": "drawings/thumb/baikal-nerpa.png"
+ },
+ "barbary-macaque": {
+  "big": "drawings/barbary-macaque.png",
+  "thumb": "drawings/thumb/barbary-macaque.png"
+ },
+ "bardia": {
+  "big": "drawings/bardia.png",
+  "thumb": "drawings/thumb/bardia.png"
+ },
+ "basking-sharks": {
+  "big": "drawings/basking-sharks.png",
+  "thumb": "drawings/thumb/basking-sharks.png"
+ },
+ "bazaruto": {
+  "big": "drawings/bazaruto.png",
+  "thumb": "drawings/thumb/bazaruto.png"
  },
  "beach-kangaroos": {
   "big": "drawings/beach-kangaroos.png",
@@ -36,17 +68,85 @@ window.DRAWINGS = {
   "big": "drawings/beluga.png",
   "thumb": "drawings/thumb/beluga.png"
  },
+ "beqa-sharks": {
+  "big": "drawings/beqa-sharks.png",
+  "thumb": "drawings/thumb/beqa-sharks.png"
+ },
+ "berenty-sifaka": {
+  "big": "drawings/berenty-sifaka.png",
+  "thumb": "drawings/thumb/berenty-sifaka.png"
+ },
+ "bimini-hammerheads": {
+  "big": "drawings/bimini-hammerheads.png",
+  "thumb": "drawings/thumb/bimini-hammerheads.png"
+ },
  "bison": {
   "big": "drawings/bison.png",
   "thumb": "drawings/thumb/bison.png"
+ },
+ "bonaventure-gannets": {
+  "big": "drawings/bonaventure-gannets.png",
+  "thumb": "drawings/thumb/bonaventure-gannets.png"
+ },
+ "bonito": {
+  "big": "drawings/bonito.png",
+  "thumb": "drawings/thumb/bonito.png"
+ },
+ "bosque-geese": {
+  "big": "drawings/bosque-geese.png",
+  "thumb": "drawings/thumb/bosque-geese.png"
+ },
+ "boulders-penguins": {
+  "big": "drawings/boulders-penguins.png",
+  "thumb": "drawings/thumb/boulders-penguins.png"
+ },
+ "bracken-bats": {
+  "big": "drawings/bracken-bats.png",
+  "thumb": "drawings/thumb/bracken-bats.png"
+ },
+ "bruny-island": {
+  "big": "drawings/bruny-island.png",
+  "thumb": "drawings/thumb/bruny-island.png"
  },
  "bubble-net": {
   "big": "drawings/bubble-net.png",
   "thumb": "drawings/thumb/bubble-net.png"
  },
+ "cantabrian-bears": {
+  "big": "drawings/cantabrian-bears.png",
+  "thumb": "drawings/thumb/cantabrian-bears.png"
+ },
+ "cape-cross": {
+  "big": "drawings/cape-cross.png",
+  "thumb": "drawings/thumb/cape-cross.png"
+ },
+ "carpathian-bears": {
+  "big": "drawings/carpathian-bears.png",
+  "thumb": "drawings/thumb/carpathian-bears.png"
+ },
+ "cassowary": {
+  "big": "drawings/cassowary.png",
+  "thumb": "drawings/thumb/cassowary.png"
+ },
+ "chambal": {
+  "big": "drawings/chambal.png",
+  "thumb": "drawings/thumb/chambal.png"
+ },
+ "chilkat-eagles": {
+  "big": "drawings/chilkat-eagles.png",
+  "thumb": "drawings/thumb/chilkat-eagles.png"
+ },
  "chimps": {
   "big": "drawings/chimps.png",
   "thumb": "drawings/thumb/chimps.png"
+ },
+ "chitwan": {
+  "big": "drawings/chitwan.png",
+  "thumb": "drawings/thumb/chitwan.png"
+ },
+ "chobe": {
+  "big": "drawings/chobe.png",
+  "thumb": "drawings/thumb/chobe.png"
  },
  "christmas-crabs": {
   "big": "drawings/christmas-crabs.png",
@@ -56,9 +156,25 @@ window.DRAWINGS = {
   "big": "drawings/cocos.png",
   "thumb": "drawings/thumb/cocos.png"
  },
+ "coral-spawning": {
+  "big": "drawings/coral-spawning.png",
+  "thumb": "drawings/thumb/coral-spawning.png"
+ },
+ "corcovado": {
+  "big": "drawings/corcovado.png",
+  "thumb": "drawings/thumb/corcovado.png"
+ },
+ "curieuse-tortoises": {
+  "big": "drawings/curieuse-tortoises.png",
+  "thumb": "drawings/thumb/curieuse-tortoises.png"
+ },
  "desert-rhino": {
   "big": "drawings/desert-rhino.png",
   "thumb": "drawings/thumb/desert-rhino.png"
+ },
+ "disko-bay": {
+  "big": "drawings/disko-bay.png",
+  "thumb": "drawings/thumb/disko-bay.png"
  },
  "donsol": {
   "big": "drawings/donsol.png",
@@ -72,6 +188,14 @@ window.DRAWINGS = {
   "big": "drawings/dugong.png",
   "thumb": "drawings/thumb/dugong.png"
  },
+ "elephant-seals": {
+  "big": "drawings/elephant-seals.png",
+  "thumb": "drawings/thumb/elephant-seals.png"
+ },
+ "elk-rut": {
+  "big": "drawings/elk-rut.png",
+  "thumb": "drawings/thumb/elk-rut.png"
+ },
  "emperor-penguin": {
   "big": "drawings/emperor-penguin.png",
   "thumb": "drawings/thumb/emperor-penguin.png"
@@ -80,9 +204,21 @@ window.DRAWINGS = {
   "big": "drawings/ethiopian-wolf.png",
   "thumb": "drawings/thumb/ethiopian-wolf.png"
  },
+ "etosha": {
+  "big": "drawings/etosha.png",
+  "thumb": "drawings/thumb/etosha.png"
+ },
+ "everglades": {
+  "big": "drawings/everglades.png",
+  "thumb": "drawings/thumb/everglades.png"
+ },
  "fakarava": {
   "big": "drawings/fakarava.png",
   "thumb": "drawings/thumb/fakarava.png"
+ },
+ "falklands": {
+  "big": "drawings/falklands.png",
+  "thumb": "drawings/thumb/falklands.png"
  },
  "fireflies": {
   "big": "drawings/fireflies.png",
@@ -104,6 +240,10 @@ window.DRAWINGS = {
   "big": "drawings/gelada.png",
   "thumb": "drawings/thumb/gelada.png"
  },
+ "giant-ibis": {
+  "big": "drawings/giant-ibis.png",
+  "thumb": "drawings/thumb/giant-ibis.png"
+ },
  "giant-panda": {
   "big": "drawings/giant-panda.png",
   "thumb": "drawings/thumb/giant-panda.png"
@@ -112,6 +252,10 @@ window.DRAWINGS = {
   "big": "drawings/gibbon-experience.png",
   "thumb": "drawings/thumb/gibbon-experience.png"
  },
+ "gladden-spit": {
+  "big": "drawings/gladden-spit.png",
+  "thumb": "drawings/thumb/gladden-spit.png"
+ },
  "glowworms": {
   "big": "drawings/glowworms.png",
   "thumb": "drawings/thumb/glowworms.png"
@@ -119,6 +263,10 @@ window.DRAWINGS = {
  "golden-monkey": {
   "big": "drawings/golden-monkey.png",
   "thumb": "drawings/thumb/golden-monkey.png"
+ },
+ "gombe": {
+  "big": "drawings/gombe.png",
+  "thumb": "drawings/thumb/gombe.png"
  },
  "gorillas": {
   "big": "drawings/gorillas.png",
@@ -132,6 +280,10 @@ window.DRAWINGS = {
   "big": "drawings/great-white.png",
   "thumb": "drawings/thumb/great-white.png"
  },
+ "hanifaru": {
+  "big": "drawings/hanifaru.png",
+  "thumb": "drawings/thumb/hanifaru.png"
+ },
  "harpy": {
   "big": "drawings/harpy.png",
   "thumb": "drawings/thumb/harpy.png"
@@ -139,6 +291,18 @@ window.DRAWINGS = {
  "hectors": {
   "big": "drawings/hectors.png",
   "thumb": "drawings/thumb/hectors.png"
+ },
+ "hermanus": {
+  "big": "drawings/hermanus.png",
+  "thumb": "drawings/thumb/hermanus.png"
+ },
+ "heron-turtles": {
+  "big": "drawings/heron-turtles.png",
+  "thumb": "drawings/thumb/heron-turtles.png"
+ },
+ "hervey-bay": {
+  "big": "drawings/hervey-bay.png",
+  "thumb": "drawings/thumb/hervey-bay.png"
  },
  "hokkaido": {
   "big": "drawings/hokkaido.png",
@@ -148,17 +312,57 @@ window.DRAWINGS = {
   "big": "drawings/horseshoe.png",
   "thumb": "drawings/thumb/horseshoe.png"
  },
+ "hortobagy-cranes": {
+  "big": "drawings/hortobagy-cranes.png",
+  "thumb": "drawings/thumb/hortobagy-cranes.png"
+ },
+ "hwange": {
+  "big": "drawings/hwange.png",
+  "thumb": "drawings/thumb/hwange.png"
+ },
+ "ibera": {
+  "big": "drawings/ibera.png",
+  "thumb": "drawings/thumb/ibera.png"
+ },
  "irrawaddy-dolphin": {
   "big": "drawings/irrawaddy-dolphin.png",
   "thumb": "drawings/thumb/irrawaddy-dolphin.png"
+ },
+ "ishasha-lions": {
+  "big": "drawings/ishasha-lions.png",
+  "thumb": "drawings/thumb/ishasha-lions.png"
+ },
+ "isla-mujeres": {
+  "big": "drawings/isla-mujeres.png",
+  "thumb": "drawings/thumb/isla-mujeres.png"
+ },
+ "island-fox": {
+  "big": "drawings/island-fox.png",
+  "thumb": "drawings/thumb/island-fox.png"
  },
  "jaguar": {
   "big": "drawings/jaguar.png",
   "thumb": "drawings/thumb/jaguar.png"
  },
+ "jardines-reina": {
+  "big": "drawings/jardines-reina.png",
+  "thumb": "drawings/thumb/jardines-reina.png"
+ },
  "jellyfish": {
   "big": "drawings/jellyfish.png",
   "thumb": "drawings/thumb/jellyfish.png"
+ },
+ "kaikoura": {
+  "big": "drawings/kaikoura.png",
+  "thumb": "drawings/thumb/kaikoura.png"
+ },
+ "kakadu": {
+  "big": "drawings/kakadu.png",
+  "thumb": "drawings/thumb/kakadu.png"
+ },
+ "kaktovik-bears": {
+  "big": "drawings/kaktovik-bears.png",
+  "thumb": "drawings/thumb/kaktovik-bears.png"
  },
  "kasanka-bats": {
   "big": "drawings/kasanka-bats.png",
@@ -172,9 +376,17 @@ window.DRAWINGS = {
   "big": "drawings/kaziranga.png",
   "thumb": "drawings/thumb/kaziranga.png"
  },
+ "kea": {
+  "big": "drawings/kea.png",
+  "thumb": "drawings/thumb/kea.png"
+ },
  "khao-yai": {
   "big": "drawings/khao-yai.png",
   "thumb": "drawings/thumb/khao-yai.png"
+ },
+ "kibale-chimps": {
+  "big": "drawings/kibale-chimps.png",
+  "thumb": "drawings/thumb/kibale-chimps.png"
  },
  "king-penguin": {
   "big": "drawings/king-penguin.png",
@@ -196,13 +408,49 @@ window.DRAWINGS = {
   "big": "drawings/kurile-bears.png",
   "thumb": "drawings/thumb/kurile-bears.png"
  },
+ "lady-elliot": {
+  "big": "drawings/lady-elliot.png",
+  "thumb": "drawings/thumb/lady-elliot.png"
+ },
+ "lake-bogoria": {
+  "big": "drawings/lake-bogoria.png",
+  "thumb": "drawings/thumb/lake-bogoria.png"
+ },
+ "lake-clark-bears": {
+  "big": "drawings/lake-clark-bears.png",
+  "thumb": "drawings/thumb/lake-clark-bears.png"
+ },
+ "lake-malawi": {
+  "big": "drawings/lake-malawi.png",
+  "thumb": "drawings/thumb/lake-malawi.png"
+ },
+ "lammergeier": {
+  "big": "drawings/lammergeier.png",
+  "thumb": "drawings/thumb/lammergeier.png"
+ },
  "lembeh": {
   "big": "drawings/lembeh.png",
   "thumb": "drawings/thumb/lembeh.png"
  },
+ "lion-tailed-macaque": {
+  "big": "drawings/lion-tailed-macaque.png",
+  "thumb": "drawings/thumb/lion-tailed-macaque.png"
+ },
  "liuwa": {
   "big": "drawings/liuwa.png",
   "thumb": "drawings/thumb/liuwa.png"
+ },
+ "loango": {
+  "big": "drawings/loango.png",
+  "thumb": "drawings/thumb/loango.png"
+ },
+ "lord-howe": {
+  "big": "drawings/lord-howe.png",
+  "thumb": "drawings/thumb/lord-howe.png"
+ },
+ "lower-zambezi": {
+  "big": "drawings/lower-zambezi.png",
+  "thumb": "drawings/thumb/lower-zambezi.png"
  },
  "lowland-gorilla": {
   "big": "drawings/lowland-gorilla.png",
@@ -216,9 +464,17 @@ window.DRAWINGS = {
   "big": "drawings/macaw-lick.png",
   "thumb": "drawings/thumb/macaw-lick.png"
  },
+ "machias-puffins": {
+  "big": "drawings/machias-puffins.png",
+  "thumb": "drawings/thumb/machias-puffins.png"
+ },
  "madagascar": {
   "big": "drawings/madagascar.png",
   "thumb": "drawings/thumb/madagascar.png"
+ },
+ "malpelo": {
+  "big": "drawings/malpelo.png",
+  "thumb": "drawings/thumb/malpelo.png"
  },
  "mana-pools": {
   "big": "drawings/mana-pools.png",
@@ -232,13 +488,37 @@ window.DRAWINGS = {
   "big": "drawings/maned-wolf.png",
   "thumb": "drawings/thumb/maned-wolf.png"
  },
+ "manu": {
+  "big": "drawings/manu.png",
+  "thumb": "drawings/thumb/manu.png"
+ },
+ "maria-wombats": {
+  "big": "drawings/maria-wombats.png",
+  "thumb": "drawings/thumb/maria-wombats.png"
+ },
  "marlin-baitball": {
   "big": "drawings/marlin-baitball.png",
   "thumb": "drawings/thumb/marlin-baitball.png"
  },
+ "maui-humpbacks": {
+  "big": "drawings/maui-humpbacks.png",
+  "thumb": "drawings/thumb/maui-humpbacks.png"
+ },
  "migration": {
   "big": "drawings/migration.png",
   "thumb": "drawings/thumb/migration.png"
+ },
+ "mindo": {
+  "big": "drawings/mindo.png",
+  "thumb": "drawings/thumb/mindo.png"
+ },
+ "minneriya": {
+  "big": "drawings/minneriya.png",
+  "thumb": "drawings/thumb/minneriya.png"
+ },
+ "mirissa-blue": {
+  "big": "drawings/mirissa-blue.png",
+  "thumb": "drawings/thumb/mirissa-blue.png"
  },
  "mobula": {
   "big": "drawings/mobula.png",
@@ -248,9 +528,17 @@ window.DRAWINGS = {
   "big": "drawings/mola.png",
   "thumb": "drawings/thumb/mola.png"
  },
+ "mon-repos": {
+  "big": "drawings/mon-repos.png",
+  "thumb": "drawings/thumb/mon-repos.png"
+ },
  "monarch": {
   "big": "drawings/monarch.png",
   "thumb": "drawings/thumb/monarch.png"
+ },
+ "mull-eagles": {
+  "big": "drawings/mull-eagles.png",
+  "thumb": "drawings/thumb/mull-eagles.png"
  },
  "mulu-bats": {
   "big": "drawings/mulu-bats.png",
@@ -260,17 +548,45 @@ window.DRAWINGS = {
   "big": "drawings/musk-ox.png",
   "thumb": "drawings/thumb/musk-ox.png"
  },
+ "narawntapu": {
+  "big": "drawings/narawntapu.png",
+  "thumb": "drawings/thumb/narawntapu.png"
+ },
  "narwhal": {
   "big": "drawings/narwhal.png",
   "thumb": "drawings/thumb/narwhal.png"
+ },
+ "ndutu-calving": {
+  "big": "drawings/ndutu-calving.png",
+  "thumb": "drawings/thumb/ndutu-calving.png"
+ },
+ "newfoundland": {
+  "big": "drawings/newfoundland.png",
+  "thumb": "drawings/thumb/newfoundland.png"
+ },
+ "ngorongoro": {
+  "big": "drawings/ngorongoro.png",
+  "thumb": "drawings/thumb/ngorongoro.png"
  },
  "ningaloo": {
   "big": "drawings/ningaloo.png",
   "thumb": "drawings/thumb/ningaloo.png"
  },
+ "noronha": {
+  "big": "drawings/noronha.png",
+  "thumb": "drawings/thumb/noronha.png"
+ },
  "numbat": {
   "big": "drawings/numbat.png",
   "thumb": "drawings/thumb/numbat.png"
+ },
+ "nuqui": {
+  "big": "drawings/nuqui.png",
+  "thumb": "drawings/thumb/nuqui.png"
+ },
+ "nyungwe-colobus": {
+  "big": "drawings/nyungwe-colobus.png",
+  "thumb": "drawings/thumb/nyungwe-colobus.png"
  },
  "okavango": {
   "big": "drawings/okavango.png",
@@ -279,6 +595,10 @@ window.DRAWINGS = {
  "olm": {
   "big": "drawings/olm.png",
   "thumb": "drawings/thumb/olm.png"
+ },
+ "orange-bellied-parrot": {
+  "big": "drawings/orange-bellied-parrot.png",
+  "thumb": "drawings/thumb/orange-bellied-parrot.png"
  },
  "orangutan": {
   "big": "drawings/orangutan.png",
@@ -295,6 +615,10 @@ window.DRAWINGS = {
  "pangolin": {
   "big": "drawings/pangolin.png",
   "thumb": "drawings/thumb/pangolin.png"
+ },
+ "paracas": {
+  "big": "drawings/paracas.png",
+  "thumb": "drawings/thumb/paracas.png"
  },
  "penguin-parade": {
   "big": "drawings/penguin-parade.png",
@@ -332,6 +656,10 @@ window.DRAWINGS = {
   "big": "drawings/puma.png",
   "thumb": "drawings/thumb/puma.png"
  },
+ "punta-tombo": {
+  "big": "drawings/punta-tombo.png",
+  "thumb": "drawings/thumb/punta-tombo.png"
+ },
  "quetzal": {
   "big": "drawings/quetzal.png",
   "thumb": "drawings/thumb/quetzal.png"
@@ -344,9 +672,29 @@ window.DRAWINGS = {
   "big": "drawings/raja-ampat.png",
   "thumb": "drawings/thumb/raja-ampat.png"
  },
+ "ras-al-jinz": {
+  "big": "drawings/ras-al-jinz.png",
+  "thumb": "drawings/thumb/ras-al-jinz.png"
+ },
  "red-panda": {
   "big": "drawings/red-panda.png",
   "thumb": "drawings/thumb/red-panda.png"
+ },
+ "red-sea-sharks": {
+  "big": "drawings/red-sea-sharks.png",
+  "thumb": "drawings/thumb/red-sea-sharks.png"
+ },
+ "rupununi": {
+  "big": "drawings/rupununi.png",
+  "thumb": "drawings/thumb/rupununi.png"
+ },
+ "sabi-sand": {
+  "big": "drawings/sabi-sand.png",
+  "thumb": "drawings/thumb/sabi-sand.png"
+ },
+ "samburu": {
+  "big": "drawings/samburu.png",
+  "thumb": "drawings/thumb/samburu.png"
  },
  "sandhill": {
   "big": "drawings/sandhill.png",
@@ -356,13 +704,45 @@ window.DRAWINGS = {
   "big": "drawings/sardine-run.png",
   "thumb": "drawings/thumb/sardine-run.png"
  },
+ "sea-otters": {
+  "big": "drawings/sea-otters.png",
+  "thumb": "drawings/thumb/sea-otters.png"
+ },
  "seadragon": {
   "big": "drawings/seadragon.png",
   "thumb": "drawings/thumb/seadragon.png"
  },
+ "seal-bay": {
+  "big": "drawings/seal-bay.png",
+  "thumb": "drawings/thumb/seal-bay.png"
+ },
+ "selangor-fireflies": {
+  "big": "drawings/selangor-fireflies.png",
+  "thumb": "drawings/thumb/selangor-fireflies.png"
+ },
+ "shark-bay-dugong": {
+  "big": "drawings/shark-bay-dugong.png",
+  "thumb": "drawings/thumb/shark-bay-dugong.png"
+ },
+ "shetland-otters": {
+  "big": "drawings/shetland-otters.png",
+  "thumb": "drawings/thumb/shetland-otters.png"
+ },
  "shoebill": {
   "big": "drawings/shoebill.png",
   "thumb": "drawings/thumb/shoebill.png"
+ },
+ "silver-bank": {
+  "big": "drawings/silver-bank.png",
+  "thumb": "drawings/thumb/silver-bank.png"
+ },
+ "skomer-puffins": {
+  "big": "drawings/skomer-puffins.png",
+  "thumb": "drawings/thumb/skomer-puffins.png"
+ },
+ "sloth-bear": {
+  "big": "drawings/sloth-bear.png",
+  "thumb": "drawings/thumb/sloth-bear.png"
  },
  "snow-leopard": {
   "big": "drawings/snow-leopard.png",
@@ -375,6 +755,10 @@ window.DRAWINGS = {
  "snub-nosed": {
   "big": "drawings/snub-nosed.png",
   "thumb": "drawings/thumb/snub-nosed.png"
+ },
+ "south-luangwa": {
+  "big": "drawings/south-luangwa.png",
+  "thumb": "drawings/thumb/south-luangwa.png"
  },
  "spectacled-bear": {
   "big": "drawings/spectacled-bear.png",
@@ -400,17 +784,33 @@ window.DRAWINGS = {
   "big": "drawings/sumatran-orangutan.png",
   "thumb": "drawings/thumb/sumatran-orangutan.png"
  },
+ "sundarbans": {
+  "big": "drawings/sundarbans.png",
+  "thumb": "drawings/thumb/sundarbans.png"
+ },
  "svalbard": {
   "big": "drawings/svalbard.png",
   "thumb": "drawings/thumb/svalbard.png"
+ },
+ "tari-bop": {
+  "big": "drawings/tari-bop.png",
+  "thumb": "drawings/thumb/tari-bop.png"
  },
  "tarsier": {
   "big": "drawings/tarsier.png",
   "thumb": "drawings/thumb/tarsier.png"
  },
+ "tasman-albatross": {
+  "big": "drawings/tasman-albatross.png",
+  "thumb": "drawings/thumb/tasman-albatross.png"
+ },
  "tasmania": {
   "big": "drawings/tasmania.png",
   "thumb": "drawings/thumb/tasmania.png"
+ },
+ "tawaki": {
+  "big": "drawings/tawaki.png",
+  "thumb": "drawings/thumb/tawaki.png"
  },
  "thresher": {
   "big": "drawings/thresher.png",
@@ -424,13 +824,29 @@ window.DRAWINGS = {
   "big": "drawings/timor-whales.png",
   "thumb": "drawings/thumb/timor-whales.png"
  },
+ "tiritiri": {
+  "big": "drawings/tiritiri.png",
+  "thumb": "drawings/thumb/tiritiri.png"
+ },
+ "tofo": {
+  "big": "drawings/tofo.png",
+  "thumb": "drawings/thumb/tofo.png"
+ },
  "tonga": {
   "big": "drawings/tonga.png",
   "thumb": "drawings/thumb/tonga.png"
  },
+ "tortuguero": {
+  "big": "drawings/tortuguero.png",
+  "thumb": "drawings/thumb/tortuguero.png"
+ },
  "tree-kangaroo": {
   "big": "drawings/tree-kangaroo.png",
   "thumb": "drawings/thumb/tree-kangaroo.png"
+ },
+ "trinidad-leatherbacks": {
+  "big": "drawings/trinidad-leatherbacks.png",
+  "thumb": "drawings/thumb/trinidad-leatherbacks.png"
  },
  "tuatara": {
   "big": "drawings/tuatara.png",
@@ -439,6 +855,10 @@ window.DRAWINGS = {
  "valdes-orca": {
   "big": "drawings/valdes-orca.png",
   "thumb": "drawings/thumb/valdes-orca.png"
+ },
+ "wapusk-cubs": {
+  "big": "drawings/wapusk-cubs.png",
+  "thumb": "drawings/thumb/wapusk-cubs.png"
  },
  "wild-ass": {
   "big": "drawings/wild-ass.png",
@@ -451,6 +871,14 @@ window.DRAWINGS = {
  "wolves": {
   "big": "drawings/wolves.png",
   "thumb": "drawings/thumb/wolves.png"
+ },
+ "zakouma": {
+  "big": "drawings/zakouma.png",
+  "thumb": "drawings/thumb/zakouma.png"
+ },
+ "zanzibar-colobus": {
+  "big": "drawings/zanzibar-colobus.png",
+  "thumb": "drawings/thumb/zanzibar-colobus.png"
  },
  "zebra-migration": {
   "big": "drawings/zebra-migration.png",

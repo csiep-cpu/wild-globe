@@ -36,6 +36,19 @@ HINTS = {
     "starlings": "a single common starling in iridescent winter plumage, plus a small swirling murmuration shape behind it",
     "kasanka-bats": "a straw-coloured fruit bat in flight, wings spread",
     "golden-monkey": "bright golden-orange back and flanks, black limbs, black crown and tail, sitting among green bamboo stems (bamboo only as a small prop)",
+    "coral-spawning": "a branching staghorn coral releasing a cloud of tiny pink-orange egg bundles drifting upward",
+    "bruny-island": "a pure white (leucistic) Bennett's wallaby: clearly a small kangaroo-type marsupial with a long thick tail, large hind feet and upright posture — NOT a rabbit",
+    "lake-malawi": "a small group of three vivid electric-blue and yellow mbuna cichlid fish",
+    "selangor-fireflies": "a small mangrove twig with several softly glowing fireflies",
+    "loango": "a hippo bursting out of an ocean wave in white surf spray",
+    "ndutu-calving": "a newborn wildebeest calf standing beside its mother",
+    "wapusk-cubs": "a polar bear mother with two small fluffy cubs",
+    "bonito": "a bright golden dorado fish, side view",
+    "tari-bop": "a blue bird-of-paradise hanging upside down displaying its blue plumes",
+    "hanifaru": "a reef manta ray with mouth open, swooping, plankton specks around it",
+    "chitwan": "an Indian one-horned rhinoceros with armour-like skin folds",
+    "cape-cross": "a Cape fur seal pup and adult resting together",
+    "bosque-geese": "a wild snow goose in flight with white body, distinctly black wingtips and a pink bill with a dark grin patch",
     "douc": "maroon-red lower legs, white forearms, black thighs, golden-orange face with white whiskers, grey body",
     "mulu-bats": "a small dark free-tailed bat in flight, wings spread, plus a faint spiralling ribbon of tiny bats behind it",
     "gibbon-experience": "an adult black crested gibbon hanging by one long arm, all black with a small tuft crest",
@@ -54,7 +67,7 @@ def env_key():
     sys.exit("No OPENAI_API_KEY found in environment or .env")
 
 def entries():
-    src = (root / "animals.js").read_text()
+    src = ((root / "animals.js").read_text() + (root / "animals2.js").read_text())
     return re.findall(r'\{ id: "([^"]+)".*?animal: "([^"]+)", latin: "([^"]+)".*?kind: "([^"]+)"', src, re.S)
 
 def generate(key, model, prompt, quality):
